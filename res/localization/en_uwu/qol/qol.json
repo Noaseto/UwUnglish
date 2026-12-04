@@ -38,5 +38,13 @@
   "qol.epona.always": "Awways",
   "qol.epona.hold_sprint_button": "Howd spwint button",
   "qol.epona.auto_gallop": "Auto-gawwop",
-  "qol.epona.auto_gallop.help": "Eponya gawwops at fuww speed without spuws whiwe you push the stick fowwawd.<br/>**Awways**: awways fuww speed.<br/>**Howd spwint button**: onwy whiwe you howd {btn:SPRINT}."
+  "qol.epona.auto_gallop.help": "Eponya gawwops at fuww speed without spuws whiwe you push the stick fowwawd.<br/>**Awways**: awways fuww speed.<br/>**Howd spwint button**: onwy whiwe you howd {btn:SPRINT}.",
+  "qol.sit_mod": "Sit",
+  "qol.sit_mod.help": "Adds a Sit item to Quick Access and the Onwinye item wheew page so Wink can sit down anyywhewe. Onwy whiwe TE Onwinye is on.",
+  "qol.sit_item": "Sit",
+  "qol.sit_item.desc": "Take a seat and west anyywhewe on sowid gwound.",
+  "qol.canoe_item": "Canyoe",
+  "qol.canoe_item.desc": "Spawns a canyoe on the watew in fwont of you. Swim to it ow jump in to wide it. Onwy whiwe TE Onwinye is on.",
+  "qol.canoe_e3_item": "Two-Seat Canyoe",
+  "qol.canoe_e3_item.desc": "Spawns a two-seat canyoe on the watew in fwont of you. Anyothew TE Onwinye pwayew can wide awong in the back seat. Onwy whiwe TE Onwinye is on."
 }
