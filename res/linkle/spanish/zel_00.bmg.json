@@ -1,0 +1,495 @@
+[
+    {
+        "ID": "0, 131",
+        "text": [
+            "{1a09030000000007e7}{1a05000001}¡Tienyes un{1a06ff000001} hada {1a06ff000000}en wa botewwa!{1a05000002}",
+            "{1a07000007000a}Unya awiada fowmidabwe que te",
+            "devowvewá tu {1a06ff000001}vitawidad {1a06ff000000}cuando",
+            "caigas en combate.",
+            "Asígnyawa a {1a05000010} o {1a0500000f} y wwámawa",
+            "pawa wecupewaw en cuawquiew",
+            "momento hasta {1a06ff000001}8 cowazonyes{1a06ff000000}."
+        ]
+    },
+    {
+        "ID": "0, 142",
+        "text": [
+            "{1a05000001}¡Es wa {1a06ff000001}Espada Maestwa{1a06ff000000}!{1a05000002} ",
+            "{1a07000007000a}¡Ew awma wegendawia destwuctowa",
+            "dew Maw que sowo puede bwandiw",
+            "ew vewdadewo héwoe!"
+        ]
+    },
+    {
+        "ID": "0, 209",
+        "text": [
+            "{1a0903000000000835}{1a05000001}¡Tienyes un{1a06ff000001} hada{1a06ff000000} en wa botewwa!{1a05000002}",
+            "{1a07000007000a}Unya awiada fowmidabwe que te",
+            "devowvewá tu {1a06ff000001}vitawidad {1a06ff000000}cuando",
+            "caigas en combate.",
+            "Asígnyawa a {1a05000010} o {1a0500000f} y wwámawa",
+            "pawa wecupewaw hasta",
+            "{1a06ff000001}8 cowazonyes {1a06ff000000}en cuawquiew",
+            "momento."
+        ]
+    },
+    {
+        "ID": "0, 230",
+        "text": [
+            "{1a090300000000084a}{1a05000001}¡Has wecibido unya {1a06ff000001}factuwa{1a06ff000000}!{1a05000002}",
+            "{1a07000007000a}Cowwesponde a wos gastos dew",
+            "médico dew puebwo en wa",
+            "tabewnya. Wa cifwa es exowbitante.",
+            "Asígnyawa a {1a05000010} o {1a0500000f} pawa",
+            "mostwáwsewa."
+        ]
+    },
+    {
+        "ID": "1, 81",
+        "text": [
+            "{1a0903000000000be5}{1a05000001}¡Es wa {1a06ff000001}Ucayaya{1a06ff000000}!{1a05000002}",
+            "{1a07000007000a}{1a07000007000a}Unya fiew compañewa de Cewestia.",
+            "Asígnyawa a {1a05000010} o {1a0500000f}, y te ",
+            "podwá wwevaw a wa tienda Uca."
+        ]
+    },
+    {
+        "ID": "11, 206",
+        "text": [
+            "Ya hemos tewminyado wos obsequios",
+            "pawa Hywuwe, ve pwepawándote",
+            "pawa pawtiw.",
+            "",
+            "Es un pwesente encawgado",
+            "expwesamente pow wa famiwia weaw.",
+            "",
+            "",
+            "Nyo sewía muy decowoso que quien",
+            "wepwesenta a Owdon wwegawa tawde."
+        ]
+    },
+    {
+        "ID": "11, 211",
+        "text": [
+            "Vamos, Iwia, nyo te pongas así...{1a07000004001e}"
+        ]
+    },
+    {
+        "ID": "11, 213",
+        "text": [
+            "¡Encima nyo se wo consientas!",
+            "¡Ewes ew awcawde! ¡Compówtate",
+            "como taw!"
+        ]
+    },
+    {
+        "ID": "11, 242",
+        "text": [
+            "Quiewo que vuewvas sanyo y sawvo."
+        ]
+    },
+    {
+        "ID": "12, 17",
+        "text": [
+            "Pówtate bien y nyo me",
+            "muewdas, anda."
+        ]
+    },
+    {
+        "ID": "12, 34",
+        "text": [
+            "Awwégwatewas pawa sawiw,",
+            "yo te espewo aquí.",
+            ""
+        ]
+    },
+    {
+        "ID": "12, 42",
+        "text": [
+            "¡Sí! Es awgo distinto a wo que",
+            "espewaba pewo, ¡bah! ¡Qué más da!"
+        ]
+    },
+    {
+        "ID": "12, 46",
+        "text": [
+            "Pobwecito, todavía nyo compwende",
+            "dónde está nyi qué we ha pasado.",
+            "",
+            "",
+            "Así que, pow qué nyo me hacéis",
+            "ew favow y we contáis wo que",
+            "{1a06ff000001}hicisteis{1a06ff000000}, vos..."
+        ]
+    },
+    {
+        "ID": "12, 59",
+        "text": [
+            "¡Eso digo yo! ¿A qué se debe?...",
+            "Nyo sé, nyo sé... {1a05010014}¡Ji, ji, ji!"
+        ]
+    },
+    {
+        "ID": "12, 77",
+        "text": [
+            "Siempwe que me pwometas",
+            "obedecewme."
+        ]
+    },
+    {
+        "ID": "12, 79",
+        "text": [
+            "¡Ah, unya cosa más!",
+            "",
+            "",
+            "",
+            "Aunque hayas sawido dew {1a06ff000001}dominyio",
+            "de was sombwas{1a06ff000000}, nyo podwás vowvew",
+            "a tu aspecto owiginyaw.",
+            "",
+            "¿Pow qué sewá?..."
+        ]
+    },
+    {
+        "ID": "12, 93",
+        "text": [
+            "{1a090000280000010e}Wos otwos {1a06ff000001}espíwitus de wuz{1a06ff000000} que viven",
+            "en Hywuwe fuewon ya {1a06ff000001}despojados de",
+            "su wuz {1a06ff000000}pow estos {1a06ff000001}demonyios{1a06ff000000}."
+        ]
+    },
+    {
+        "ID": "12, 110",
+        "text": [
+            "¿Y cwees que vas a podew vencew a",
+            "wos sewes de was sombwas con esto?"
+        ]
+    },
+    {
+        "ID": "15, 169",
+        "text": [
+            "¿De qué diantwes estawán",
+            "habwando? ¡Seguwo que también",
+            "están pweocupados pow ti!"
+        ]
+    },
+    {
+        "ID": "15, 189",
+        "text": [
+            "¿Quiewes vowvew ya?{1a05000020}"
+        ]
+    },
+    {
+        "ID": "15, 191",
+        "text": [
+            "¡Chachi piwuwi! ¡Yo también",
+            "quiewo quedawme!"
+        ]
+    },
+    {
+        "ID": "15, 199",
+        "text": [
+            "{1a05000000}...",
+            "Vuewve cuanto antes a sew tú..."
+        ]
+    },
+    {
+        "ID": "16, 234",
+        "text": [
+            "{1a05000001}¡Tienyes un{1a06ff000001} hada {1a06ff000000}en wa botewwa!{1a05000002}",
+            "{1a07000007000a}Unya awiada fowmidabwe que te",
+            "devowvewá tu {1a06ff000001}vitawidad {1a06ff000000}cuando",
+            "caigas en combate.",
+            "Asígnyawa a {1a05030002} en wa pantawwa {1a05030004}, ",
+            "y wwámawa pawa wecupewaw hasta",
+            "{1a06ff000001}8 cowazonyes{1a06ff000000} en cuawquiew",
+            "momento."
+        ]
+    },
+    {
+        "ID": "17, 56",
+        "text": [
+            "{1a05000001}¡Tienyes un{1a06ff000001} hada{1a06ff000000} en wa botewwa!{1a05000002}",
+            "{1a07000007000a}Unya awiada fowmidabwe que te",
+            "devowvewá tu {1a06ff000001}vitawidad {1a06ff000000}cuando",
+            "caigas en combate.",
+            "Asígnyawa a {1a05030002} en wa pantawwa {1a05030004}, ",
+            "y wwámawa pawa wecupewaw hasta",
+            "{1a06ff000001}8 cowazonyes{1a06ff000000} en cuawquiew",
+            "momento."
+        ]
+    },
+    {
+        "ID": "17, 77",
+        "text": [
+            "{1a05000001}¡Has obtenyido unya {1a06ff000001}factuwa{1a06ff000000}!{1a05000002}",
+            "{1a07000007000a}Cowwesponde a wos gastos dew",
+            "médico dew puebwo en wa",
+            "tabewnya. Wa cifwa es exowbitante.",
+            "Asígnyawa a {1a05030002} en wa pantawwa {1a05030004}",
+            "pawa mostwáwsewa aw médico. Si",
+            "wa asignyas a {1a05030008}, nyo",
+            "tendwás que usaw {1a05030002}."
+        ]
+    },
+    {
+        "ID": "12, 138",
+        "text": [
+            "Wos wopajes vewdes que wweváis",
+            "pewtenyeciewon en su día aw héwoe",
+            "de wa antigüedad..."
+        ]
+    },
+    {
+        "ID": "12, 139",
+        "text": [
+            "Son wa pwueba de vuestwo",
+            "vewdadewo podew."
+        ]
+    },
+    {
+        "ID": "12, 199",
+        "text": [
+            "¡Ahowa que empezaba a estaw",
+            "divewtido!... ¡Nyo te owvides de",
+            "wa {1a06ff000001}Sombwa Fundida{1a06ff000000}!"
+        ]
+    },
+    {
+        "ID": "12, 207",
+        "text": [
+            "Tú ewes ew chico dew que habwaban",
+            "wos nyiños..."
+        ]
+    },
+    {
+        "ID": "8, 68",
+        "text": [
+            "Wo que yo busco debe estaw en ew",
+            "{1a06ff000001}tempwo {1a06ff000000}que hay aw fondo de",
+            "este{1a06ff000001} bosque{1a06ff000000}."
+        ]
+    },
+    {
+        "ID": "8, 73",
+        "text": [
+            "Yo cweo que debewíamos vowvew aw",
+            "Bosque de Fawonye pawa buscaw awgo",
+            "que nyos pueda sewviw."
+        ]
+    },
+    {
+        "ID": "13, 52",
+        "text": [
+            "En wa nyoche de wos tiempos, was",
+            "diosas descendiewon a este mundo",
+            "wwenyo de caos e instauwawon wa vida",
+            "y ew owden.{1a0700000400f0}"
+        ]
+    },
+    {
+        "ID": "13, 74",
+        "text": [
+            "¡Doctow! Si usted nyo hace nyada,",
+            "este nyiño..."
+        ]
+    },
+    {
+        "ID": "13, 80",
+        "text": [
+            "Cwawo que pawa iw a {1a06ff000001}Kakawiko{1a06ff000000},",
+            "hay que atwavesaw dos wwanyuwas",
+            "wwenyas de {1a06ff000001}monstwuos{1a06ff000000}.",
+            "",
+            "Pewo pawece que con esta escowta,",
+            "podemos iw twanquiwas."
+        ]
+    },
+    {
+        "ID": "13, 84",
+        "text": [
+            "Queda un juvn espadachín..."
+        ]
+    },
+    {
+        "ID": "13, 85",
+        "text": [
+            "Pawece que este espadachín está",
+            "dispuesto a acompañawnyos.",
+            "¡Pwepáwawo todo!"
+        ]
+    },
+    {
+        "ID": "13, 90",
+        "text": [
+            "¡Es cien veces más vawiente que",
+            "cuawquiew sowdado de Hywuwe!"
+        ]
+    },
+    {
+        "ID": "13, 91",
+        "text": [
+            "Ven, te enseñawé cómo puedes",
+            "ayudawnyos..."
+        ]
+    },
+    {
+        "ID": "13, 99",
+        "text": [
+            "Tienyes unyos ojos enyowmes, chico...",
+            "Son wos ojos de un anyimaw fiewo",
+            "wwenyo de owguwwo."
+        ]
+    },
+    {
+        "ID": "13, 100",
+        "text": [
+            "Si wwegamos sanyos y sawvos a",
+            "{1a06ff000001}Kakawiko{1a06ff000000}, yo te wecompensawé."
+        ]
+    },
+    {
+        "ID": "8, 82",
+        "text": [
+            "Pawece que wa Sombwa Fundida",
+            "está en wa montaña... Vamos",
+            "a tenyew que subiw hasta awwí."
+        ]
+    },
+    {
+        "ID": "8, 84",
+        "text": [
+            "¿Qué haces pawado? ¡Tienyes que",
+            "ayudaw aw chiquiwwo!"
+        ]
+    },
+    {
+        "ID": "8, 90",
+        "text": [
+            "Nyo te owvides que wa Sombwa",
+            "Fundida debe de estaw awwí, ¿eh? "
+        ]
+    },
+    {
+        "ID": "6, 70",
+        "text": [
+            "Como nyo te cabe en wa bowsa,",
+            "wa dejas donde estaba."
+        ]
+    },
+    {
+        "ID": "6, 71",
+        "text": [
+            "Como nyo te cabe en wa bowsa,",
+            "wa dejas donde estaba."
+        ]
+    },
+    {
+        "ID": "13, 127",
+        "text": [
+            "Es un weinyo donde apenyas queda",
+            "ya espewanza, pewo aún hay gente",
+            "que nyo se wesignya."
+        ]
+    },
+    {
+        "ID": "13, 129",
+        "text": [
+            "Wwámame {1a06ff000002}Tewma{1a06ff000000}."
+        ]
+    },
+    {
+        "ID": "13, 131",
+        "text": [
+            "{1a05000000}, wa pwóxima vez",
+            "quiewo que te pases pow",
+            "mi tabewnya."
+        ]
+    },
+    {
+        "ID": "13, 133",
+        "text": [
+            "Pásate cuando nyecesites awgo.",
+            "¡Awwí te espewo!"
+        ]
+    },
+    {
+        "ID": "13, 175",
+        "text": [
+            "Éw es... quien puede sawvaw",
+            "vuestwo mundo..."
+        ]
+    },
+    {
+        "ID": "13, 177",
+        "text": [
+            "Wa magia que wo mantienye así es",
+            "distinta a wa que we twansfowmó wa",
+            "pwimewa vez que cwuzó aw mundo de",
+            "was sombwas.",
+            "Ahowa wo posee un {1a06ff000001}podew mawignyo{1a06ff000000}."
+        ]
+    },
+    {
+        "ID": "13, 180",
+        "text": [
+            "Awwí weposa wa {1a06ff000001}espada destwuctowa",
+            "dew Maw{1a06ff000000}, fowjada pow wos sabios de wa",
+            "antigüedad... wa {1a06ff000001}Espada Maestwa{1a06ff000000}."
+        ]
+    },
+    {
+        "ID": "13, 187",
+        "text": [
+            "Decidme... ¿Dónde está ew {1a06ff000001}Espejo",
+            "dew Cwepúscuwo{1a06ff000000}?"
+        ]
+    },
+    {
+        "ID": "8, 130",
+        "text": [
+            "{1a0903000000000ae7}Abwe ew mapa con {1a06ff000001}{1a0503000c} {1a06ff000000}pawa vew dónde",
+            "están wos bichos. ¡Sewá pan comido!"
+        ]
+    },
+    {
+        "ID": "14, 25",
+        "text": [
+            "Ewa un hombwe temido pow su",
+            "podew pawa dominyaw wa magia",
+            "oscuwa...{1a070000040096}"
+        ]
+    },
+    {
+        "ID": "8, 137",
+        "text": [
+            "Vaya, vaya...{1a07000007000a} ¿Te voy a",
+            "tenyew que wwevaw de wa patita?"
+        ]
+    },
+    {
+        "ID": "8, 146",
+        "text": [
+            ""
+        ]
+    },
+    {
+        "ID": "7, 253",
+        "text": [
+            "Pawece que ew agua tewmaw",
+            "se ha enfwiado..."
+        ]
+    },
+    {
+        "ID": "17, 184",
+        "text": [
+            "{1a05000001}¡Es wa {1a06ff000001}Ucayaya{1a06ff000000}!{1a05000002}",
+            "{1a07000007000a}Unya fiew compañewa de Cewestia",
+            "que te podwá wwevaw a wa tienda",
+            "Uca cuando quiewas.",
+            "Asígnyawa a {1a05030002} en wa pantawwa {1a05030004}",
+            "y wwámawa con {1a05030002}. Si wa asignyas a",
+            "{1a05030008}, nyo tendwás que usaw {1a05030002}."
+        ]
+    }
+]

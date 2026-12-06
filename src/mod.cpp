@@ -33,14 +33,16 @@ IMPORT_SERVICE(ResourceService, svc_resource);
 IMPORT_SERVICE(HookService, svc_hook);
 
 IMPORT_OPTIONAL_SERVICE(TwilitEssentialsLocalizationService, svc_te_localization);
-static TwilitEssentialsLanguageHandle s_language = 0;
+static TwilitEssentialsLanguageHandle s_languageEn = 0;
+static TwilitEssentialsLanguageHandle s_languageEs = 0;
 
 using json = nlohmann::json;
 
 namespace {
 std::vector<mods::flow::MessageOverride> overridenMessage;
 uint16_t kGroupCount = 9;
-std::map<std::pair<uint16_t, uint16_t>, std::vector<uint8_t> > zelBmgMap;
+std::map<std::pair<uint16_t, uint16_t>, std::vector<uint8_t> > zelBmgMapEn;
+std::map<std::pair<uint16_t, uint16_t>, std::vector<uint8_t> > zelBmgMapEs;
 
 void loadFolder(const std::string& languageFolder,
     std::map<std::pair<uint16_t, uint16_t>, std::vector<uint8_t> >& map) {
@@ -125,8 +127,9 @@ void overrideMessage(const std::map<std::pair<uint16_t, uint16_t>, std::vector<u
         overridenMessage.push_back(std::move(messageOverride));
         overridenMessages++;
     }
+    std::string languageName = language == MESSAGE_LANGUAGE_ENGLISH ? "english" : "spanish";
     svc_log->debug(mod_ctx, fmt::format("replaced {} messages for {}", overridenMessages,
-        "english").c_str());
+        languageName).c_str());
 }
 
 bool isLinkleModActive;
@@ -134,10 +137,14 @@ bool isLinkleModActive;
 void overrideMessages(bool isLinkleModActive) {
     // load the override map
     if (isLinkleModActive) {
-        loadFolder("linkle/english/", zelBmgMap);
+        loadFolder("linkle/english/", zelBmgMapEn);
+        loadFolder("linkle/spanish/", zelBmgMapEs);
     }
-    loadFolder("english/", zelBmgMap);
-    overrideMessage(zelBmgMap, MESSAGE_LANGUAGE_ENGLISH);
+    loadFolder("english/", zelBmgMapEn);
+    overrideMessage(zelBmgMapEn, MESSAGE_LANGUAGE_ENGLISH);
+
+    loadFolder("spanish/", zelBmgMapEs);
+    overrideMessage(zelBmgMapEs, MESSAGE_LANGUAGE_SPANISH);
 }
 } // namespace
 
@@ -151,13 +158,19 @@ MOD_EXPORT ModResult mod_initialize(ModError*) {
         return result;
     }
 
-    // Add a language option inside Twilit Essentials if it exists
+    // Add languages option inside Twilit Essentials if it exists
     if (svc_te_localization) {
         TwilitEssentialsLanguageDesc desc = TWILIT_ESSENTIALS_LANGUAGE_DESC_INIT;
         desc.code = "en_uwu";
         desc.name = "UwUnglish";
         desc.fallback = "en";
-        svc_te_localization->add_language(mod_ctx, &desc, &s_language);
+        svc_te_localization->add_language(mod_ctx, &desc, &s_languageEn);
+
+        TwilitEssentialsLanguageDesc descEs = TWILIT_ESSENTIALS_LANGUAGE_DESC_INIT;
+        descEs.code = "es_uwu";
+        descEs.name = "Espanyol";
+        descEs.fallback = "es";
+        svc_te_localization->add_language(mod_ctx, &descEs, &s_languageEs);
     }
 
     return MOD_OK;
@@ -167,7 +180,8 @@ MOD_EXPORT ModResult mod_update(ModError*) {
     bool isEnabled = uwunglish::modUtil::is_mod_enabled("com.ditrey.linkle");
     if (isLinkleModActive != isEnabled) {
         isLinkleModActive = isEnabled;
-        zelBmgMap.clear();
+        zelBmgMapEn.clear();
+        zelBmgMapEs.clear();
         overridenMessage.clear();
         uwunglish::hooks::uninstall();
 
@@ -181,9 +195,11 @@ MOD_EXPORT ModResult mod_shutdown(ModError*) {
     overridenMessage.clear();
     uwunglish::hooks::uninstall();
 
-    if (svc_te_localization && s_language != 0) {
-        svc_te_localization->remove_language(mod_ctx, s_language);
-        s_language = 0;
+    if (svc_te_localization && s_languageEn != 0) {
+        svc_te_localization->remove_language(mod_ctx, s_languageEn);
+        svc_te_localization->remove_language(mod_ctx, s_languageEs);
+        s_languageEn = 0;
+        s_languageEs = 0;
     }
 
     return MOD_OK;

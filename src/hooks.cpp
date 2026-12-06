@@ -43,7 +43,8 @@ using LightDrawFn = void (dMsgScrnLight_c::*)(f32*, f32, f32, f32, f32, f32, f32
 DEFINE_HOOK(static_cast<LightDrawFn>(&dMsgScrnLight_c::draw), dMsgScrnLight_c__draw);
 
 
-std::unordered_map<uint32_t, std::string> hookMap = {
+std::unordered_map<uint32_t, std::string> hookMap;
+std::unordered_map<uint32_t, std::string> hookMapEn = {
     // Plumm mini-game : score
     {0x53e, ""},
 
@@ -105,6 +106,196 @@ std::unordered_map<uint32_t, std::string> hookMap = {
     /* Quest log 3 */{0x42, ""},
 
     //// Game over
+    // See also the hook method `hookPre_draw`
+    // I've done a messy hack to change the background color to fit the new word
+    /* game over */ {0x381, ""},
+
+    //// Minigames
+    /* start */{0x3e3, ""},
+    /* ready */{0x515, ""},
+    /* lose */{0x539, ""},
+
+    ////Map
+    // world
+    /* Hyrule Kingdom */ {0x579, ""}, {0x583, ""},
+    // provinces
+    /* Ordona */{0x57d, ""}, {0x57a, ""}, {0x57b, ""}, {0x57c, ""},
+    /* Faron */{0x57e, ""}, {0x580, ""}, {0x58d, ""},
+    /* Eldin */{0x584, ""}, {0x581, ""}, {0x582, ""}, {0x589, ""}, {0x58f, ""},
+    /* Lanayru */{0x588, ""}, {0x585, ""}, {0x586, ""}, {0x587, ""}, {0x58c, ""}, {0x58e, ""},
+    /* Peak */{0x590, ""}, {0x58a, ""},
+    /* Desert */{0x591, ""}, {0x58b, ""},
+    // buttons
+    /* Z  */ {0x529, ""}, {0x52a, ""},
+    /* Stick */{0x524, ""}, {0x525, ""}, {0x526, ""}, {0x528, ""},
+    // portals
+    /* Ordon Spring */{0x5cd, ""},
+    /* S. Faron Woods */{0x5ce, ""},
+    /* N. Faron Woods */{0x5cf, ""},
+    /* Kakariko village */{0x5d0, ""},
+    /* Death Mountain */{0x5d1, ""},
+    /* Castle Town */{0x5d2, ""},
+    /* Zora's Domain */{0x5d3, ""},
+    /* Lake Hylia */{0x5d4, ""},
+    /* Kakariko Gorge */{0x5d5, ""},
+    /* Bridge of Eldin */{0x5d6, ""},
+    /* Snowpeak Top */{0x5d7, ""},
+    /* Gerudo Mesa */{0x5d8, ""},
+    /* Upper Zora's River */{0x5d9, ""},
+    /* Sacred Grove */{0x5da, ""},
+    /* Mirror Chamber */{0x5db, ""},
+
+    //// NO, I don't know where they are all displayed
+    /* No */ {0x8, ""}, // Generic no
+    /* NO */{0x519, ""},
+    /* NO */{0x51C, ""},
+    /* NO */{0x4b1, ""}, // should be portal
+    /* NO */{0x520, ""}, // should be portal
+
+    //// Letters
+    /* Turn page */ {0x4d7, ""},
+    /* Next */{0x408, ""},
+
+    //// Hidden skills
+    {1708, ""}, {1709, ""}, {1710, ""}, {1711, ""}, {1712, ""}, {1713, ""}, {1714, ""},
+
+    //// action strings (from getActionString)
+    // roll, throw, etc...
+    {891, ""},   // Move (in dungeon'a map)
+    {0x3d6, ""}, // Roll
+    {981, ""},   // clear
+    {0x368, ""}, // details
+    {983, ""},
+    {1001, ""},
+    {1005, ""},
+    {1007, ""},
+    {1010, ""},
+    {1015, ""},
+    {1018, ""},
+    {1019, ""},
+    {1020, ""},
+    {1024, ""},
+    {1026, ""},
+    {1028, ""},
+    {1029, ""},
+    {1032, ""},
+    {1033, ""},
+    {1035, ""},
+    {1036, ""},
+    {1039, ""},
+    {1042, ""},
+    {1043, ""},
+    {1046, ""},
+    {1049, ""},
+    {1050, ""},
+    {1053, ""},
+    {1054, ""},
+    {1055, ""},
+    {1057, ""},
+    {1059, ""},
+    {1060, ""},
+    {1062, ""}, // Slap
+    {1063, ""},
+    {0x42b, ""}, // Roll
+    {1068, ""},
+    {1071, ""},
+    {1074, ""},
+    {1075, ""},
+    {1077, ""},
+    {1079, ""},
+    {1080, ""},
+    {1081, ""},
+    {1085, ""},
+    {1086, ""},
+    {1087, ""},
+    {1092, ""},
+    {1093, ""},
+    {1094, ""},
+    {1096, ""},
+    {1097, ""},
+    {1144, ""},
+    {1145, ""},
+    {1146, ""},
+    {1148, ""},
+    {1160, ""},
+    {1163, ""},
+    {1164, ""},
+    {1165, ""},
+    {1166, ""},
+    {1204, ""},
+    {1237, ""}, // howl
+    {1377, ""},
+    {1399, ""},
+    {1904, ""},
+};
+
+// copied from english, but that's a bad idea because not all the word are the same :c
+// it is indeed a bad idea, "escarbar, percibir, hablar, atacar", to name a few,
+// Atras on the map
+std::unordered_map<uint32_t, std::string> hookMapEs = {
+    // Plumm mini-game : score
+    {0x53e, ""},
+
+    //// Collection
+    /* collection title*/{0x3E1, ""},
+    /* nothing */
+    // Swords
+    /* Ordon Sword */{0x18d, ""},/* Wooden Sword */{0x1a4, ""},
+    /* Master Sword (infused) */{0x1ae, ""},/* Master Sword */{0x18e, ""},
+    // Shields
+    /* Ordon Shield */{0x18f, ""},/* Wooden Shield */{0x190, ""},/* Hylian Shield */{0x191, ""},
+    // Clothes
+    /* Hero's Clothes */ {0x194, ""},/* Zora Armor */ {0x196, ""},/* Magic Armor */ {0x195, ""},
+    // Heart
+    /* Piece of heart*/{0x186, ""},
+    // Key items
+    /* Mirror shards (x3)*/{0x20a, ""}, {0x20b, ""}, {0x20c, ""},
+    // Wallet
+    /* Base */ {0x199, ""}, /* Big */ {0x19a, ""}, /* Giant */ {0x19b, ""},
+    // Quiver
+    /* Base */ {0x1b9, ""}, /* Big */ {0x1ba, ""}, /* Giant */ {0x1bb, ""},
+    // Golden bugs
+    /* Details */{0x5b8, ""},
+    /* NO, when giving bug to agitha */{0x4be, ""},
+    // Hidden skills
+    {0x5b0, ""},
+    // scent
+    /* Ilia */{0x215, ""},
+    /* Poe */ {0x217, ""},
+    /* Reekfish */{0x218, ""},
+    /* Youths */ {0x219, ""},
+    /* Medicine */{0x21a, ""},
+    // Poe souls
+    {0x245, ""},
+    // Fish journal
+    {0x5a1, ""},
+    // fish names
+    {0x59E, ""}, {0x59D, ""}, {0x59B, ""}, {0x599, ""}, {0x59A, ""}, {0x59C, ""},
+    // Largest, number caught
+    {0x59F, ""}, {0x5A0, ""},
+    // Letters
+    {0x4c8, ""},
+
+    //// Start menu, probably already overriden with message services
+    /* Choose a quest log, file selection */ {0x43, ""},
+    /* Copy to where */{0x44, ""},
+    /* New quest log */{0x4d, ""},
+    /* Press start */ {0x64, ""},
+    /* Confirm */ {0x55, ""},
+    /* Erase */{0x57, ""},
+    /* Start */{0x58, ""},
+    /* Total play time */{0x3d1, ""},
+    /* Link */{0x382, ""},
+    /* Epona */{0x383, ""},
+    /* Enter horse name */{0x384, ""},
+    /* Enter name */{0x385, ""},
+    /* Quest log 1 */{0x40, ""},
+    /* Quest log 2 */{0x41, ""},
+    /* Quest log 3 */{0x42, ""},
+
+    //// Game over
+    // See also the hook method `hookPre_draw`
+    // I've done a messy hack to change the background color to fit the new word
     /* game over */ {0x381, ""},
 
     //// Minigames
@@ -346,6 +537,7 @@ HookAction hookPre_draw(ModContext*, void* args, void* retval, void* userdata) {
 }
 
 // the hook works, but I don't see where the buffer is set with the "30|60|100 arrows" value :/
+// in spanish, arrows are flechas, I'm lazy and won't translate that for now
 void hookPost_setTag(ModContext*, void* args, void* retval, void* userdata) {
     char* buffer = mods::arg_ref<char*>(args, 3);
     if (buffer == nullptr)
@@ -363,16 +555,42 @@ void hookPost_setTag(ModContext*, void* args, void* retval, void* userdata) {
 ModResult initialize(bool isLinkleModActive) {
     ModResult result;
 
-    result = loadFile("english/hookTexts.json", hookMap);
-    if (result != MOD_OK) {
-        return result;
-    }
-
-    if (isLinkleModActive) {
-        result = loadFile("linkle/english/hookTexts.json", hookMap);
+    // TODO This is lazy and should be reworked
+    switch (OSGetLanguage()) {
+    case OS_LANGUAGE_ENGLISH:
+        result = loadFile("english/hookTexts.json", hookMapEn);
         if (result != MOD_OK) {
             return result;
         }
+
+        if (isLinkleModActive) {
+            result = loadFile("linkle/english/hookTexts.json", hookMapEn);
+            if (result != MOD_OK) {
+                return result;
+            }
+        }
+        hookMap = hookMapEn;
+        break;
+    case OS_LANGUAGE_SPANISH:
+        result = loadFile("spanish/hookTexts.json", hookMapEs);
+        if (result != MOD_OK) {
+            return result;
+        }
+
+        if (isLinkleModActive) {
+            result = loadFile("linkle/spanish/hookTexts.json", hookMapEs);
+            if (result != MOD_OK) {
+                return result;
+            }
+        }
+        hookMap = hookMapEs;
+        break;
+    case OS_LANGUAGE_GERMAN:
+    case OS_LANGUAGE_ITALIAN:
+    case OS_LANGUAGE_DUTCH:
+    case OS_LANGUAGE_FRENCH:
+        svc_log->warn(mod_ctx, "Not yet implemented for this language");
+        break;
     }
 
     if (mods::hook::add_post<dMeter2Info_c__GetStringKanji>(hookPost_GetStringKanji_uwufied) !=
@@ -408,7 +626,7 @@ ModResult initialize(bool isLinkleModActive) {
     if (mods::hook::add_post<dMsgOUnit_c__setTag>(hookPost_setTag) !=
         MOD_OK) {
         svc_log->error(mod_ctx, fmt::format("Failed to add pre-hook for {}",
-            "dMsgScrnLight_c__draw").c_str());
+            "dMsgOUnit_c__setTag").c_str());
         return MOD_ERROR;
     }
 
