@@ -8,7 +8,7 @@ def uwuify(text):
     result = []
     for i, c in enumerate(text):
         result.append(c)
-        if c in "nN" and i + 1 < len(text) and text[i + 1] in "aeiouyàâäéèêëîïôöùûüAEIOUYÀÂÄÉÈÊËÎÏÔÖÙÛÜ":
+        if c in "ñÑnN" and i + 1 < len(text) and text[i + 1] in "aeiouáàâäéèêëíîïóôöúùûüAEIOUÁÀÂÄÉÈÊËÍÎÏÓÔÖÚÙÛÜ":
             result.append("Y" if text[i + 1].isupper() else "y")
     text = "".join(result)
 

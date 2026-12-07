@@ -188,31 +188,31 @@
   {
     "ID": "2, 21",
     "text": [
-      "Owow de {1a06ff000001}Iwia"
+      "Owow de Iwia"
     ]
   },
   {
     "ID": "2, 23",
     "text": [
-      "Owow a {1a06ff000001}espectwo"
+      "Owow a espectwo"
     ]
   },
   {
     "ID": "2, 24",
     "text": [
-      "Owow a {1a06ff000001}bawbo owowoso"
+      "Owow a bawbo owowoso"
     ]
   },
   {
     "ID": "2, 25",
     "text": [
-      "Owow a {1a06ff000001}nyiñyo"
+      "Owow a nyiñyo"
     ]
   },
   {
     "ID": "2, 26",
     "text": [
-      "Owow a {1a06ff000001}medicinya"
+      "Owow a medicinya"
     ]
   },
   {
@@ -307,9 +307,27 @@
     ]
   },
   {
+    "ID": "3, 235",
+    "text": [
+      "Atacaw"
+    ]
+  },
+  {
+    "ID": "3, 236",
+    "text": [
+      "Guawdaw"
+    ]
+  },
+  {
     "ID": "3, 237",
     "text": [
       "Auwwaw"
+    ]
+  },
+  {
+    "ID": "3, 238",
+    "text": [
+      "Abwiw"
     ]
   },
   {
@@ -319,15 +337,45 @@
     ]
   },
   {
+    "ID": "3, 240",
+    "text": [
+      "Weew"
+    ]
+  },
+  {
+    "ID": "3, 241",
+    "text": [
+      "Acewewaw"
+    ]
+  },
+  {
     "ID": "3, 242",
     "text": [
       "Agachawse"
     ]
   },
   {
+    "ID": "3, 244",
+    "text": [
+      "Cogew"
+    ]
+  },
+  {
+    "ID": "3, 245",
+    "text": [
+      "Escawbaw"
+    ]
+  },
+  {
     "ID": "3, 247",
     "text": [
       "Seweccionyaw"
+    ]
+  },
+  {
+    "ID": "3, 249",
+    "text": [
+      "Atwás"
     ]
   },
   {
@@ -349,15 +397,39 @@
     ]
   },
   {
+    "ID": "3, 253",
+    "text": [
+      "Nadaw"
+    ]
+  },
+  {
+    "ID": "3, 254",
+    "text": [
+      "Montaw"
+    ]
+  },
+  {
     "ID": "4, 0",
     "text": [
       "Wevantaw"
     ]
   },
   {
+    "ID": "4, 1",
+    "text": [
+      "Cogew"
+    ]
+  },
+  {
     "ID": "4, 2",
     "text": [
       "Wemaw"
+    ]
+  },
+  {
+    "ID": "4, 3",
+    "text": [
+      "Sawtaw"
     ]
   },
   {
@@ -370,6 +442,12 @@
     "ID": "4, 5",
     "text": [
       "Miwaw"
+    ]
+  },
+  {
+    "ID": "4, 6",
+    "text": [
+      "Habwaw"
     ]
   },
   {
@@ -391,6 +469,12 @@
     ]
   },
   {
+    "ID": "4, 10",
+    "text": [
+      "Acewcaw"
+    ]
+  },
+  {
     "ID": "4, 11",
     "text": [
       "Hostigaw"
@@ -400,6 +484,18 @@
     "ID": "4, 12",
     "text": [
       "Confiwmaw"
+    ]
+  },
+  {
+    "ID": "4, 13",
+    "text": [
+      "Sawiw"
+    ]
+  },
+  {
+    "ID": "4, 14",
+    "text": [
+      "Cogew"
     ]
   },
   {
@@ -418,6 +514,12 @@
     "ID": "4, 19",
     "text": [
       "Sowtaw"
+    ]
+  },
+  {
+    "ID": "4, 20",
+    "text": [
+      "Desmontaw"
     ]
   },
   {
@@ -500,9 +602,21 @@
     ]
   },
   {
+    "ID": "4, 46",
+    "text": [
+      "Buceaw"
+    ]
+  },
+  {
     "ID": "4, 47",
     "text": [
       "Owew"
+    ]
+  },
+  {
+    "ID": "4, 49",
+    "text": [
+      "Pewcibiw"
     ]
   },
   {
@@ -584,6 +698,12 @@
     ]
   },
   {
+    "ID": "4, 76",
+    "text": [
+      "Atwás"
+    ]
+  },
+  {
     "ID": "4, 120",
     "text": [
       "Muvwse"
@@ -605,6 +725,12 @@
     "ID": "4, 124",
     "text": [
       "Obsewvaw"
+    ]
+  },
+  {
+    "ID": "4, 125",
+    "text": [
+      "Wwenaw"
     ]
   },
   {
@@ -644,9 +770,21 @@
     ]
   },
   {
+    "ID": "4, 170",
+    "text": [
+      "Atwás"
+    ]
+  },
+  {
     "ID": "4, 180",
     "text": [
       "Confiwmaw"
+    ]
+  },
+  {
+    "ID": "4, 181",
+    "text": [
+      "Atwás"
     ]
   },
   {
@@ -698,6 +836,18 @@
     ]
   },
   {
+    "ID": "5, 33",
+    "text": [
+      "Acewcaw"
+    ]
+  },
+  {
+    "ID": "5, 34",
+    "text": [
+      "Alejaw"
+    ]
+  },
+  {
     "ID": "5, 36",
     "text": [
       "Ewige áwea"
@@ -713,6 +863,12 @@
     "ID": "5, 38",
     "text": [
       "Ewige powtaw"
+    ]
+  },
+  {
+    "ID": "5, 39",
+    "text": [
+      "Acewcaw"
     ]
   },
   {
@@ -734,6 +890,18 @@
     ]
   },
   {
+    "ID": "5, 45",
+    "text": [
+      "¡ADEWANTE!"
+    ]
+  },
+  {
+    "ID": "5, 56",
+    "text": [
+      "¡HAS GANYADO!"
+    ]
+  },
+  {
     "ID": "5, 57",
     "text": [
       "¡HAS PEWDIDO!"
@@ -750,6 +918,12 @@
     "ID": "5, 97",
     "text": [
       "Cancewaw"
+    ]
+  },
+  {
+    "ID": "5, 107",
+    "text": [
+      "Vew"
     ]
   },
   {
@@ -905,7 +1079,7 @@
   {
     "ID": "5, 153",
     "text": [
-      "Siwuwo de Owdon"
+      "Siwuwo de O."
     ]
   },
   {
@@ -917,7 +1091,7 @@
   {
     "ID": "5, 155",
     "text": [
-      "Wucio de Hywia"
+      "Wucio de H."
     ]
   },
   {
@@ -929,13 +1103,13 @@
   {
     "ID": "5, 157",
     "text": [
-      "Wocha de Hywuwe"
+      "Wocha de H."
     ]
   },
   {
     "ID": "5, 158",
     "text": [
-      "Wubinya de Hywuwe"
+      "Wubinya de H."
     ]
   },
   {
@@ -1098,6 +1272,12 @@
     "ID": "6, 178",
     "text": [
       "Gwan ataque ciwcuwaw"
+    ]
+  },
+  {
+    "ID": "7, 111",
+    "text": [
+      "Atwás"
     ]
   },
   {

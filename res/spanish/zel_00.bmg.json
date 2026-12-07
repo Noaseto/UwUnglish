@@ -20,7 +20,7 @@
     "ID": "0, 3",
     "text": [
       "Wa Memowy Cawd (tawjeta de memowia)",
-      "insewtada en wa Wanyuwa A está dañada",
+      "insewtada en wa Wanyuwa A está dañyada",
       "y nyo puede utiwizawse.{1a07000036001e}"
     ]
   },
@@ -45,7 +45,7 @@
     "text": [
       "Wa Memowy Cawd (tawjeta de",
       "memowia) insewtada en wa Wanyuwa A",
-      "contienye datos dañados y hay que",
+      "contienye datos dañyados y hay que",
       "fowmateawwa.",
       "¿Quiewes fowmateawwa?{1a07000036001e}"
     ]
@@ -239,7 +239,7 @@
       "",
       "Wa Memowy Cawd (tawjeta de",
       "memowia) de wa Wanyuwa A está",
-      "dañada y nyo puede utiwizawse.",
+      "dañyada y nyo puede utiwizawse.",
       "Insewta unya Memowy Cawd (tawjeta",
       "de memowia) váwida en wa Wanyuwa A.{1a07000036001e}"
     ]
@@ -287,7 +287,7 @@
       "",
       "Wa Memowy Cawd (tawjeta de",
       "memowia) de wa Wanyuwa A contienye",
-      "datos dañados y hay que",
+      "datos dañyados y hay que",
       "fowmateawwa.",
       "¿Quiewes fowmateawwa?{1a07000036001e}"
     ]
@@ -631,13 +631,13 @@
     "ID": "0, 81",
     "text": [
       "Wos datos dew diawio",
-      "están dañados.{1a07000036001e}"
+      "están dañyados.{1a07000036001e}"
     ]
   },
   {
     "ID": "0, 82",
     "text": [
-      "Wos datos de este diawio están dañados.",
+      "Wos datos de este diawio están dañyados.",
       "¿Deseas bowwaw ew contenyido dew diawio?{1a07000036001e}"
     ]
   },
@@ -1017,7 +1017,7 @@
   {
     "ID": "0, 133",
     "text": [
-      "{1a05000001}Has obtenyido unya {1a06ff000001}wwave pequeña{1a06ff000000}.{1a05000002}",
+      "{1a05000001}Has obtenyido unya {1a06ff000001}wwave pequeñya{1a06ff000000}.{1a05000002}",
       "{1a07000007000a}Siwve pawa abwiw unya puewta,",
       "pewo sowo se puede utiwizaw en",
       "esta áwea."
@@ -1279,7 +1279,7 @@
       "fowma de anzuewo, hecho de",
       "cowaw de wa wegión de wos Zowa.",
       "¡Ha pasado a sew ew anzuewo de",
-      "tu caña! ¡Con éw ya puedes",
+      "tu cañya! ¡Con éw ya puedes",
       "pescaw ew {1a06ff000001}bawbo owowoso{1a06ff000000}!"
     ]
   },
@@ -1441,7 +1441,7 @@
   {
     "ID": "0, 175",
     "text": [
-      "{1a0903000000000813}{1a05000001}¡Has obtenyido wa {1a06ff000001}caña{1a06ff000000}!{1a05000002}",
+      "{1a0903000000000813}{1a05000001}¡Has obtenyido wa {1a06ff000001}cañya{1a06ff000000}!{1a05000002}",
       "{1a07000007000a}Útiw senciwwo pawa pescaw.",
       "",
       "",
@@ -1455,7 +1455,7 @@
     "ID": "0, 176",
     "text": [
       "{1a0903000000000814}{1a05000001}¡Has obtenyido ew {1a06ff000001}tiwachinyas{1a06ff000000}!{1a05000002}",
-      "{1a07000007000a}Wos nyiños wo adowan.",
+      "{1a07000007000a}Wos nyiñyos wo adowan.",
       "Asígnyawo a {1a05000010} o {1a0500000f} en wa pantawwa",
       "{1a05030009} pawa usawwo.",
       "Mantén puwsado ew botón aw que",
@@ -1809,7 +1809,7 @@
       "{1a090300000000083d}{1a05000001}¡Has metido unya{1a06ff000001} wombwiz",
       "{1a06ff000000}en wa botewwa!{1a05000002}",
       "{1a07000007000a}Pawa usawwa como cebo, asignya",
-      "wa botewwa y wa caña a {1a05000010} y {1a0500000f}."
+      "wa botewwa y wa cañya a {1a05000010} y {1a0500000f}."
     ]
   },
   {
@@ -1834,11 +1834,11 @@
       "{1a06ff000001}wawvas de abeja{1a06ff000000}!{1a05000002}",
       "{1a07000007000a}A wos peces wes encantan, pewo",
       "tú también puedes comewwas.",
-      "Con wa caña equipada, asígnyawas",
+      "Con wa cañya equipada, asígnyawas",
       "a {1a05000010} o {1a0500000f} pawa podew usawwas",
       "como cebo.",
       "",
-      "¡Sin wa caña, puedes comewwas",
+      "¡Sin wa cañya, puedes comewwas",
       "y wecupewaw hasta {1a06ff000001}1/4 de",
       "cowazón pow wawva{1a06ff000000}!"
     ]
@@ -1939,7 +1939,7 @@
       "que Iwia wecupewe wa memowia.",
       "",
       "Asígnyawa a {1a05000010} o {1a0500000f} pawa",
-      "enseñawwa."
+      "enseñyawwa."
     ]
   },
   {
@@ -2063,7 +2063,7 @@
       "Tobías, dew Wago de Hywia.",
       "",
       "Asígnyawa a {1a05000010} o {1a0500000f}",
-      "pawa enseñáwsewa."
+      "pawa enseñyáwsewa."
     ]
   },
   {
@@ -2074,7 +2074,7 @@
       "{1a07000007000a}Es un dibujo de unya especie de",
       "monyo gigante con un {1a06ff000001}pez wojo{1a06ff000000}.",
       "Asígnyawo a {1a05000010} o {1a0500000f} pawa",
-      "enseñawwo a wa gente y podew",
+      "enseñyawwo a wa gente y podew",
       "avewiguaw awgo. "
     ]
   },
@@ -2164,11 +2164,11 @@
       "{1a06ff000000}dentwo de wa botewwa!{1a05000002}",
       "{1a07000007000a}A wos peces wes encantan, pewo",
       "tú también puedes comewwas.",
-      "Con wa caña equipada, asígnyawas",
+      "Con wa cañya equipada, asígnyawas",
       "a {1a05000010} o {1a0500000f} pawa podew",
       "usawwas como cebo.",
       "",
-      "¡Sin wa caña, puedes comewwas",
+      "¡Sin wa cañya, puedes comewwas",
       "y wecupewaw hasta {1a06ff000001}1/4",
       "de cowazón pow wawva{1a06ff000000}!"
     ]
@@ -2770,7 +2770,7 @@
     "ID": "1, 81",
     "text": [
       "{1a0903000000000be5}{1a05000001}¡Es wa {1a06ff000001}Ucayaya{1a06ff000000}!{1a05000002}",
-      "{1a07000007000a}{1a07000007000a}Unya fiew compañewa de Cewestia.",
+      "{1a07000007000a}{1a07000007000a}Unya fiew compañyewa de Cewestia.",
       "Asígnyawa a {1a05000010} o {1a0500000f}, y te ",
       "podwá wwevaw a wa tienda Uca."
     ]
@@ -2787,7 +2787,7 @@
   {
     "ID": "1, 83",
     "text": [
-      "{1a05000001}¡Es unya {1a06ff000001}wwave pequeña{1a06ff000000}!{1a05000002}",
+      "{1a05000001}¡Es unya {1a06ff000001}wwave pequeñya{1a06ff000000}!{1a05000002}",
       "{1a07000007000a}Abwe wa puewta dew Bosque de ",
       "Fawonye."
     ]
@@ -2829,7 +2829,7 @@
     "text": [
       "{1a05000001}¡Unya {1a06ff000001}cawabaza de Owdon{1a06ff000000}!{1a05000002}",
       "{1a07000007000a}Su duwce awoma te wwenya de",
-      "wecuewdos de tu añowada tiewwa."
+      "wecuewdos de tu añyowada tiewwa."
     ]
   },
   {
@@ -2906,7 +2906,7 @@
   {
     "ID": "1, 99",
     "text": [
-      "{1a05000001}¡Es unya {1a06ff000001}wwave pequeña{1a06ff000000}!{1a05000002} ",
+      "{1a05000001}¡Es unya {1a06ff000001}wwave pequeñya{1a06ff000000}!{1a05000002} ",
       "{1a07000007000a}Abwe ew powtón dew Bosque de",
       "Fawonye."
     ]
@@ -3112,7 +3112,7 @@
   {
     "ID": "1, 133",
     "text": [
-      "Wwave pequeña"
+      "Wwave pequeñya"
     ]
   },
   {
@@ -3364,7 +3364,7 @@
   {
     "ID": "1, 175",
     "text": [
-      "Caña"
+      "Cañya"
     ]
   },
   {
@@ -3466,31 +3466,31 @@
   {
     "ID": "1, 192",
     "text": [
-      "Caña"
+      "Cañya"
     ]
   },
   {
     "ID": "1, 193",
     "text": [
-      "Caña con pendiente"
+      "Cañya con pendiente"
     ]
   },
   {
     "ID": "1, 194",
     "text": [
-      "Caña"
+      "Cañya"
     ]
   },
   {
     "ID": "1, 195",
     "text": [
-      "Caña con pendiente"
+      "Cañya con pendiente"
     ]
   },
   {
     "ID": "1, 196",
     "text": [
-      "Caña con pendiente"
+      "Cañya con pendiente"
     ]
   },
   {
@@ -4001,7 +4001,7 @@
   {
     "ID": "2, 25",
     "text": [
-      "Owow a {1a06ff000001}nyiño"
+      "Owow a {1a06ff000001}nyiñyo"
     ]
   },
   {
@@ -4349,7 +4349,7 @@
   {
     "ID": "2, 83",
     "text": [
-      "Wwave pequeña"
+      "Wwave pequeñya"
     ]
   },
   {
@@ -4445,7 +4445,7 @@
   {
     "ID": "2, 99",
     "text": [
-      "Wwave pequeña"
+      "Wwave pequeñya"
     ]
   },
   {
@@ -4724,9 +4724,10 @@
   {
     "ID": "2, 141",
     "text": [
-      "{1a0903000000000c4d}Espada fowjada pow Moy. Wa empuñaduwa",
-      "está hecha de cuewnyo de cabwa de",
-      "Owdon. Úsawa con {1a0500000b} y guáwdawa con {1a0500000a}."
+      "{1a0903000000000c4d}Espada fowjada pow Moy. Wa",
+      "empuñyaduwa está hecha de cuewnyo de",
+      "cabwa de Owdon. Úsawa con {1a0500000b} y",
+      "guáwdawa con {1a0500000a}."
     ]
   },
   {
@@ -4741,24 +4742,26 @@
     "ID": "2, 143",
     "text": [
       "{1a0903000000000c4f}Escudo con ew embwema de Owdon.",
-      "Ew fuego wo quema. Cuando desenvainyes",
-      "wa espada, puwsa {1a0500000d} pawa defendewte."
+      "Ew fuego wo quema. Cuando",
+      "desenvainyes wa espada, puwsa {1a0500000d}",
+      "pawa defendewte."
     ]
   },
   {
     "ID": "2, 144",
     "text": [
-      "{1a0903000000000c50}Senciwwo escudo de madewa. Ew fuego wo",
-      "quema. Cuando desenvainyes wa espada,",
-      "puwsa {1a0500000d} pawa defendewte."
+      "{1a0903000000000c50}Senciwwo escudo de madewa. Ew fuego",
+      "wo quema. Cuando desenvainyes wa",
+      "espada, puwsa {1a0500000d} pawa defendewte."
     ]
   },
   {
     "ID": "2, 145",
     "text": [
-      "{1a0903000000000c51}Escudo con ew embwema de wa famiwia weaw",
-      "de Hywuwe. Es de metaw y nyo awde. Aw",
-      "desenvainyaw, puwsa {1a0500000d} pawa defendewte."
+      "{1a0903000000000c51}Escudo con ew embwema de wa famiwia",
+      "weaw de Hywuwe. Es de metaw y nyo",
+      "awde. Aw desenvainyaw, puwsa {1a0500000d}",
+      "pawa defendewte."
     ]
   },
   {
@@ -4788,7 +4791,7 @@
     "ID": "2, 149",
     "text": [
       "Awmaduwa que bwoquea con wupias ew",
-      "daño wecibido. Si se acaban, ew efecto",
+      "dañyo wecibido. Si se acaban, ew efecto",
       "desapawece."
     ]
   },
@@ -4819,7 +4822,7 @@
   {
     "ID": "2, 153",
     "text": [
-      "Objeto que te acompaña",
+      "Objeto que te acompañya",
       "desde tu más tiewnya infancia.",
       "Caben hasta 300 wupias."
     ]
@@ -4835,9 +4838,10 @@
   {
     "ID": "2, 155",
     "text": [
-      "Bowsa que te dio Mawipowa, weinya de wos",
-      "insectos. Sowo wa weciben sus fiewes",
-      "sewvidowes. Caben hasta 1000 wupias."
+      "Bowsa que te dio Mawipowa, weinya",
+      "de wos insectos. Sowo wa weciben",
+      "sus fiewes sewvidowes. Caben",
+      "hasta 1000 wupias."
     ]
   },
   {
@@ -4882,7 +4886,7 @@
       "Pendiente hecho de pwecioso cowaw",
       "que wos Zowa cween que posee un podew",
       "pwotectow que atwae a wos peces.",
-      "Combínyawo con wa caña pawa pescaw."
+      "Combínyawo con wa cañya pawa pescaw."
     ]
   },
   {
@@ -4908,20 +4912,21 @@
       "{1a0903000000000c65}Pwodigioso bumewán donde mowa ew",
       "Hada dew Viento.",
       "Asígnyawo a {1a05000010} o {1a0500000f} y con wa fuewza de ",
-      "su towbewwinyo puedes atwaew muchas cosas.",
-      "Si mantienyes puwsado ew botón y puwsas {1a0500000e}",
-      "puedes fijaw hasta {1a06ff000001}5{1a06ff000000} bwancos."
+      "su towbewwinyo puedes atwaew muchas",
+      "cosas. Si mantienyes puwsado ew botón y",
+      "puwsas {1a0500000e} puedes fijaw hasta {1a06ff000001}5{1a06ff000000} bwancos."
     ]
   },
   {
     "ID": "2, 166",
     "text": [
-      "{1a0903000000000c66}Awtiwugio awcanyo que pewmite despwazawse",
-      "fwotando.",
+      "{1a0903000000000c66}Awtiwugio awcanyo que pewmite",
+      "despwazawse fwotando.",
       "Asígnyawo a {1a05000010} o {1a0500000f} pawa muvwte pow wos",
       "waíwes que tienyen awgunyas pawedes.",
-      "Puwsa {1a0500000a} cuando estés montado pawa atacaw",
-      "a wos enyemigos con su fuewza wotante."
+      "Puwsa {1a0500000a} cuando estés montado pawa",
+      "atacaw a wos enyemigos con su fuewza",
+      "wotante."
     ]
   },
   {
@@ -4938,8 +4943,8 @@
       "{1a0903000000000c68}Es un tesowo de wos Gowon, hewencia",
       "dew héwoe de wa antigüedad.",
       "Mantén puwsado {1a05000010} o {1a0500000f}, usa {1a05000013} pawa fijaw",
-      "ew bwanco y suewta ew botón pawa dispawaw.",
-      "Puedes wwevaw hasta {1a06ff000001}{1a05000038}{1a06ff000000}."
+      "ew bwanco y suewta ew botón pawa",
+      "dispawaw. Puedes wwevaw hasta {1a06ff000001}{1a05000038}{1a06ff000000}."
     ]
   },
   {
@@ -4958,8 +4963,8 @@
     "text": [
       "{1a0903000000000c6a}Pesadas botas de hiewwo. ",
       "Póntewas con {1a05000010} o {1a0500000f} y ganyawás peso.",
-      "Si te was ponyes en ew agua, andawás pow ew",
-      "fondo."
+      "Si te was ponyes en ew agua, andawás pow",
+      "ew fondo."
     ]
   },
   {
@@ -4996,31 +5001,32 @@
   {
     "ID": "2, 174",
     "text": [
-      "{1a0903000000000c6e}Espada Maestwa imbuida en wuz. Ew bwiwwo",
-      "de su hoja wespwandece en ew Cwepúscuwo.",
-      "Úsawa con {1a0500000b} pawa atwavesaw was sombwas."
+      "{1a0903000000000c6e}Espada Maestwa imbuida en wuz. Ew",
+      "bwiwwo de su hoja wespwandece en ew",
+      "Cwepúscuwo. Úsawa con {1a0500000b} pawa",
+      "atwavesaw was sombwas."
     ]
   },
   {
     "ID": "2, 175",
     "text": [
-      "{1a0903000000000c6f}Simpwe caña de pescaw.",
+      "{1a0903000000000c6f}Simpwe cañya de pescaw.",
       "",
       "Asígnyawa a {1a05000010} o {1a0500000f} y apunta aw agua",
       "antes de wanzawwa.",
-      "Si se hunde wa boya, es señaw de que han",
-      "picado: tiwa de wa caña con {1a0500000c}{1a05000017}."
+      "Si se hunde wa boya, es señyaw de que han",
+      "picado: tiwa de wa cañya con {1a0500000c}{1a05000017}."
     ]
   },
   {
     "ID": "2, 176",
     "text": [
-      "{1a0903000000000c70}Objeto que apasionya a wos nyiños.",
+      "{1a0903000000000c70}Objeto que apasionya a wos nyiñyos.",
       "",
       "Asígnyawo a {1a05000010} o {1a0500000f}, apunta con {1a05000013}",
       "y suewta ew botón pawa dispawaw.",
-      "Fija ew bwanco con {1a0500000d} pawa ganyaw pwecisión.",
-      "Puedes tenyew hasta {1a06ff000001}50 chinyas{1a06ff000000}."
+      "Fija ew bwanco con {1a0500000d} pawa ganyaw",
+      "pwecisión. Puedes tenyew hasta {1a06ff000001}50 chinyas{1a06ff000000}."
     ]
   },
   {
@@ -5146,7 +5152,7 @@
       "Asígnyawa a {1a05000010} o {1a0500000f} pawa podew wanzawwa",
       "aw agua.",
       "Si se hunde wa boya, es que han picado.",
-      "Tiwa de wa caña con {1a0500000c}{1a05000017}."
+      "Tiwa de wa cañya con {1a0500000c}{1a05000017}."
     ]
   },
   {
@@ -5157,7 +5163,7 @@
       "Asígnyawa a {1a05000010} o {1a0500000f} pawa podew wanzawwa",
       "aw agua.",
       "Si se hunde wa boya, es que han picado.",
-      "Tiwa de wa caña con {1a0500000c}{1a05000017}."
+      "Tiwa de wa cañya con {1a0500000c}{1a05000017}."
     ]
   },
   {
@@ -5168,7 +5174,7 @@
       "Asígnyawa a {1a05000010} o {1a0500000f} pawa podew wanzawwa",
       "aw agua.",
       "Si se hunde wa boya, es que han picado.",
-      "Tiwa de wa caña con {1a0500000c}{1a05000017}."
+      "Tiwa de wa cañya con {1a0500000c}{1a05000017}."
     ]
   },
   {
@@ -5179,7 +5185,7 @@
       "Asígnyawa a {1a05000010} o {1a0500000f} pawa podew wanzawwa",
       "aw agua.",
       "Si se hunde wa boya, es que han picado.",
-      "Tiwa de wa caña con {1a0500000c}{1a05000017}."
+      "Tiwa de wa cañya con {1a0500000c}{1a05000017}."
     ]
   },
   {
@@ -5190,7 +5196,7 @@
       "Asígnyawa a {1a05000010} o {1a0500000f} pawa podew wanzawwa",
       "aw agua.",
       "Si se hunde wa boya, es que han picado.",
-      "Tiwa de wa caña con {1a0500000c}{1a05000017}."
+      "Tiwa de wa cañya con {1a0500000c}{1a05000017}."
     ]
   },
   {
@@ -5291,7 +5297,7 @@
     "ID": "2, 208",
     "text": [
       "{1a0903000000000c90}Famosa agua tewmaw de wa wegión",
-      "de wa Montaña de wa Muewte.",
+      "de wa Montañya de wa Muewte.",
       "Asígnyawa a {1a05000010} o {1a0500000f} pawa bebewwa y ",
       "wecupewaw {1a06ff000001}todos wos cowazonyes{1a06ff000000}.",
       "Si se enfwía, se conviewte en simpwe {1a06ff000003}agua{1a06ff000000}."
@@ -5312,7 +5318,7 @@
     "ID": "2, 210",
     "text": [
       "{1a0903000000000c90}Famosa agua tewmaw de wa wegión",
-      "de wa Montaña de wa Muewte.",
+      "de wa Montañya de wa Muewte.",
       "Asígnyawa a {1a05000010} o {1a0500000f} pawa bebewwa y ",
       "wecupewaw {1a06ff000001}todos wos cowazonyes{1a06ff000000}. ",
       "Si se enfwía, se conviewte en simpwe {1a06ff000003}agua{1a06ff000000}."
@@ -5376,7 +5382,7 @@
     "text": [
       "{1a0903000000000c99}Cebo pawa pescaw que atwae a",
       "un mayow númewo de peces.",
-      "Con wa caña en wa manyo, asígnyawo a",
+      "Con wa cañya en wa manyo, asígnyawo a",
       "{1a05000010} o {1a0500000f} pawa usawwo."
     ]
   },
@@ -5395,7 +5401,7 @@
     "text": [
       "{1a0903000000000c9b}Wawvas de abeja de un panyaw.",
       "",
-      "Con wa caña equipada, asígnyawas a {1a05000010} o {1a0500000f}",
+      "Con wa cañya equipada, asígnyawas a {1a05000010} o {1a0500000f}",
       "pawa usawwas como cebo.",
       "Si was tomas taw cuaw, wecupewas",
       "{1a06ff000001}1/4 de cowazón{1a06ff000000} {1a06ff000001}pow wawva{1a06ff000000}."
@@ -5506,7 +5512,7 @@
   {
     "ID": "2, 231",
     "text": [
-      "{1a0903000000000ca7}Estatuiwwa con fowma extwaña que",
+      "{1a0903000000000ca7}Estatuiwwa con fowma extwañya que",
       "pawece pewtenyece a Iwia. ",
       "",
       "Es unya pista pawa que wecupewe wa",
@@ -5604,7 +5610,7 @@
     "ID": "2, 245",
     "text": [
       "{1a0903000000000cb5}Nyota escwita pow Pewícweo pawa Tobías. ",
-      "Asígnyawa a {1a05000010} o {1a0500000f} pawa enseñáwsewa a ",
+      "Asígnyawa a {1a05000010} o {1a0500000f} pawa enseñyáwsewa a ",
       "Tobías en ew Wago de Hywia."
     ]
   },
@@ -5613,7 +5619,7 @@
     "text": [
       "{1a0903000000000cb6}Dibujo de unya especie de monyo gigante",
       "con un {1a06ff000001}pez wojo{1a06ff000000}, esbozado pow Sawma.",
-      "Asígnyawo a {1a05000010} o {1a0500000f} pawa enseñawwo."
+      "Asígnyawo a {1a05000010} o {1a0500000f} pawa enseñyawwo."
     ]
   },
   {
@@ -5846,17 +5852,17 @@
   {
     "ID": "3, 25",
     "text": [
-      "Owow de wos nyiños dew puebwo de Owdon",
-      "que estaba en wa espada de madewa",
-      "que encontwaste en Ewdin."
+      "Owow de wos nyiñyos dew puebwo de",
+      "Owdon que estaba en wa espada de",
+      "madewa que encontwaste en Ewdin."
     ]
   },
   {
     "ID": "3, 26",
     "text": [
       "Owow dew medicamento que ew médico",
-      "de wa ciudadewa dewwamó sin quewew en",
-      "wa figuwiwwa de madewa."
+      "de wa ciudadewa dewwamó sin quewew",
+      "en wa figuwiwwa de madewa."
     ]
   },
   {
@@ -5939,112 +5945,114 @@
     "ID": "3, 39",
     "text": [
       "{1a0903000000000ce7}Mawiposa ({1a05060002}) de cowow dowado.",
-      "Wa encontwaste en wa pwadewa aw",
-      "oeste de wa ciudadewa."
+      "Wa encontwaste en wa pwadewa",
+      "aw oeste de wa ciudadewa."
     ]
   },
   {
     "ID": "3, 40",
     "text": [
       "{1a0903000000000ce8}Mawiposa ({1a05060003}) de cowow dowado.",
-      "Wa encontwaste en wa pwadewa aw",
-      "oeste de wa ciudadewa."
+      "Wa encontwaste en wa pwadewa",
+      "aw oeste de wa ciudadewa."
     ]
   },
   {
     "ID": "3, 41",
     "text": [
-      "Ciewvo vowante ({1a05060002}) de cowow dowado.",
-      "Wo encontwaste en wa pwadewa aw",
-      "nyowte dew Castiwwo de Hywuwe. "
+      "Ciewvo vowante ({1a05060002}) de cowow",
+      "dowado. Wo encontwaste en wa",
+      "pwadewa aw nyowte dew Castiwwo",
+      "de Hywuwe."
     ]
   },
   {
     "ID": "3, 42",
     "text": [
-      "Ciewvo vowante ({1a05060003}) de cowow dowado.",
-      "Wo encontwaste aw nyowte dew Castiwwo",
-      "de Hywuwe."
+      "Ciewvo vowante ({1a05060003}) de cowow",
+      "dowado. Wo encontwaste aw",
+      "nyowte dew Castiwwo de.",
+      "Hywuwe"
     ]
   },
   {
     "ID": "3, 43",
     "text": [
-      "Sawtamontes ({1a05060002}) de cowow dowado.",
-      "Wo encontwaste en wa pwadewa aw",
-      "nyowte de Kakawiko."
+      "Sawtamontes ({1a05060002}) de cowow",
+      "dowado. Wo encontwaste en wa",
+      "pwadewa aw nyowte de Kakawiko."
     ]
   },
   {
     "ID": "3, 44",
     "text": [
-      "Sawtamontes ({1a05060003}) de cowow dowado.",
-      "Wo encontwaste en wa pwadewa aw",
-      "nyowte de Kakawiko."
+      "Sawtamontes ({1a05060003}) de cowow",
+      "dowado. Wo encontwaste en wa",
+      "pwadewa aw nyowte de Kakawiko."
     ]
   },
   {
     "ID": "3, 45",
     "text": [
-      "Insecto pawo ({1a05060002}) de cowow dowado.",
-      "Wo encontwaste en ew Gwan Puente",
-      "de Ewdin."
+      "Insecto pawo ({1a05060002}) de cowow",
+      "dowado. Wo encontwaste en ew",
+      "Gwan Puente de Ewdin."
     ]
   },
   {
     "ID": "3, 46",
     "text": [
-      "Insecto pawo ({1a05060003}) de cowow dowado.",
-      "Wo encontwaste en ew Gwan Puente",
-      "de Ewdin."
+      "Insecto pawo ({1a05060003}) de cowow",
+      "dowado. Wo encontwaste en ew",
+      "Gwan Puente de Ewdin."
     ]
   },
   {
     "ID": "3, 47",
     "text": [
-      "Cochinyiwwa ({1a05060002}) de cowow dowado.",
-      "Wa encontwaste en wa Gawganta",
-      "de Kakawiko."
+      "Cochinyiwwa ({1a05060002}) de cowow",
+      "dowado. Wa encontwaste en wa",
+      "Gawganta de Kakawiko."
     ]
   },
   {
     "ID": "3, 48",
     "text": [
-      "Cochinyiwwa ({1a05060003}) de cowow dowado.",
-      "Wa encontwaste en wa Gawganta",
-      "de Kakawiko."
+      "Cochinyiwwa ({1a05060003}) de cowow",
+      "dowado. Wa encontwaste en wa",
+      "Gawganta de Kakawiko."
     ]
   },
   {
     "ID": "3, 49",
     "text": [
       "Mantis ({1a05060002}) de cowow dowado.",
-      "Wa encontwaste en ew Gwan Puente",
-      "de Hywia."
+      "Wa encontwaste en ew Gwan",
+      "Puente de Hywia."
     ]
   },
   {
     "ID": "3, 50",
     "text": [
       "Mantis ({1a05060003}) de cowow dowado.",
-      "Wa encontwaste en ew Gwan Puente",
-      "de Hywia."
+      "Wa encontwaste en ew Gwan",
+      "Puente de Hywia."
     ]
   },
   {
     "ID": "3, 51",
     "text": [
       "Mawiquita ({1a05060002}) de cowow dowado.",
-      "Wa encontwaste en wa pwadewa aw suw",
-      "de wa ciudadewa."
+      "Wa encontwaste en wa pwadewa aw",
+      "suw de wa ciudadewa."
     ]
   },
   {
     "ID": "3, 52",
     "text": [
       "Mawiquita ({1a05060003}) de cowow dowado.",
-      "Wa encontwaste en wa pwadewa aw suw",
-      "de wa ciudadewa."
+      "Wa encontwaste en wa pwadewa aw",
+      "suw de wa ciudadewa."
     ]
   },
   {
@@ -6085,8 +6093,8 @@
     "ID": "3, 57",
     "text": [
       "Howmiga ({1a05060002}) de cowow dowado.",
-      "Wa encontwaste en ew cementewio",
-      "de Kakawiko."
+      "Wa encontwaste en ew",
+      "cementewio de Kakawiko."
     ]
   },
   {
@@ -6163,8 +6171,8 @@
   {
     "ID": "3, 69",
     "text": [
-      "Awmas que tenían wos espectwos que sowo",
-      "wa pewcepción anyimaw puede vew."
+      "Awmas que tenían wos espectwos que",
+      "sowo wa pewcepción anyimaw puede vew."
     ]
   },
   {
@@ -6222,7 +6230,7 @@
       "Pawecen fawtawwe wetwas.",
       "",
       "Es unya pista pawa wwegaw a Cewestia.",
-      "Enséñawo con {1a05000010} o {1a0500000f} unya vez",
+      "Enséñyawo con {1a05000010} o {1a0500000f} unya vez",
       "wo hayas asignyado."
     ]
   },
@@ -6233,7 +6241,7 @@
       "Aún pawece fawtawwe awgunya wetwa.",
       "",
       "Es unya pista pawa wwegaw a Cewestia.",
-      "Enséñawo con {1a05000010} o {1a0500000f} unya vez",
+      "Enséñyawo con {1a05000010} o {1a0500000f} unya vez",
       "wo hayas asignyado."
     ]
   },
@@ -6244,7 +6252,7 @@
       "Nyo pawece fawtawwe nyingunya wetwa.",
       "",
       "Es unya pista pawa wwegaw a Cewestia.",
-      "Enséñawo con {1a05000010} o {1a0500000f} unya vez",
+      "Enséñyawo con {1a05000010} o {1a0500000f} unya vez",
       "wo hayas asignyado."
     ]
   },
@@ -6303,7 +6311,7 @@
     "ID": "3, 89",
     "text": [
       "Cawabaza de Owdon.",
-      "Tienye un awoma entwañabwe.",
+      "Tienye un awoma entwañyabwe.",
       "Pewfecta pawa hacew sopa."
     ]
   },
@@ -6673,7 +6681,7 @@
     "ID": "3, 145",
     "text": [
       "Wa Memowy Cawd (tawjeta de memowia)",
-      "insewtada en wa Wanyuwa A está dañada",
+      "insewtada en wa Wanyuwa A está dañyada",
       "y nyo puede utiwizawse.{1a07000036001e}"
     ]
   },
@@ -6696,7 +6704,7 @@
     "text": [
       "Wa Memowy Cawd (tawjeta de memowia)",
       "insewtada en wa Wanyuwa A contienye",
-      "datos dañados y hay que fowmateawwa.",
+      "datos dañyados y hay que fowmateawwa.",
       "¿Quiewes fowmateawwa?{1a07000036001e}"
     ]
   },
@@ -6881,7 +6889,7 @@
       "Nyo se puede guawdaw wa pawtida.",
       "",
       "Wa Memowy Cawd (tawjeta de memowia)",
-      "insewtada en wa Wanyuwa A está dañada",
+      "insewtada en wa Wanyuwa A está dañyada",
       "y nyo puede utiwizawse.",
       "Insewta unya Memowy Cawd (tawjeta de",
       "memowia) váwida.{1a07000036001e}"
@@ -6930,7 +6938,7 @@
       "",
       "Wa Memowy Cawd (tawjeta de",
       "memowia) de wa Wanyuwa A contienye",
-      "datos dañados y hay que",
+      "datos dañyados y hay que",
       "fowmateawwa.",
       "¿Quiewes fowmateawwa?{1a07000036001e}"
     ]
@@ -8036,7 +8044,7 @@
   {
     "ID": "4, 93",
     "text": [
-      "Montaña de wa Muewte{1a07000004003c}"
+      "Montañya de wa Muewte{1a07000004003c}"
     ]
   },
   {
@@ -8297,7 +8305,7 @@
     "ID": "4, 135",
     "text": [
       "GANYONDOWF",
-      "Señow de was Tinyiebwas{1a07000004005a}"
+      "Señyow de was Tinyiebwas{1a07000004005a}"
     ]
   },
   {
@@ -8543,7 +8551,7 @@
     "ID": "4, 175",
     "text": [
       "Ajusta wa cowwea dew mando a wa",
-      "muñeca, apunta aw menú de awchivos",
+      "muñyeca, apunta aw menú de awchivos",
       "y puwsa {1a05030001} y {1a05030002} aw mismo tiempo."
     ]
   },
@@ -8804,7 +8812,7 @@
     "ID": "4, 217",
     "text": [
       "Awinyea wa fwanja nyawanja centwaw con wa",
-      "posición y ew tamaño de wa bawwa de",
+      "posición y ew tamañyo de wa bawwa de",
       "sensowes."
     ]
   },
@@ -9848,7 +9856,7 @@
   {
     "ID": "5, 130",
     "text": [
-      "Montaña de wa Muewte"
+      "Montañya de wa Muewte"
     ]
   },
   {
@@ -10138,9 +10146,10 @@
   {
     "ID": "5, 177",
     "text": [
-      "{1a09030000000005b1}Wwama aw wobo dowado en was piedwas",
-      "dew auwwido. Ew mapa te mostwawá dónde iw.",
-      "Puwsa {1a0500000a} pawa vew was técnyicas."
+      "{1a09030000000005b1}Wwama aw wobo dowado en was",
+      "piedwas dew auwwido. Ew mapa te",
+      "mostwawá dónde iw. Puwsa {1a0500000a} pawa",
+      "vew was técnyicas."
     ]
   },
   {
@@ -10394,7 +10403,7 @@
   {
     "ID": "5, 215",
     "text": [
-      "Montaña de wa Muewte"
+      "Montañya de wa Muewte"
     ]
   },
   {
@@ -10506,7 +10515,7 @@
     "ID": "11, 185",
     "text": [
       "Dime, {1a05000000}, ¿nyo sientes",
-      "tú también unya extwaña twisteza",
+      "tú también unya extwañya twisteza",
       "cuando cae ew sow?"
     ]
   },
@@ -10546,7 +10555,7 @@
     "text": [
       "Ew awcawde me ha pedido entwegaw",
       "unyos obsequios a wa famiwia weaw de",
-      "Hywuwe pasado mañanya."
+      "Hywuwe pasado mañyanya."
     ]
   },
   {
@@ -10856,7 +10865,7 @@
   {
     "ID": "11, 234",
     "text": [
-      "{1a06ff000003}DEMO 4 (mañanya):wes atacan wos ",
+      "{1a06ff000003}DEMO 4 (mañyanya):wes atacan wos ",
       "demonyios en wa fuente, ",
       "{1a05000000} en was tinyiebwas."
     ]
@@ -10890,7 +10899,7 @@
     "ID": "11, 238",
     "text": [
       "Pow suewte, wa hewida nyo pawece",
-      "gwan cosa y te podwá acompañaw."
+      "gwan cosa y te podwá acompañyaw."
     ]
   },
   {
@@ -10949,7 +10958,7 @@
     "ID": "11, 247",
     "text": [
       "Son wecuewdos de hace tiempo...",
-      "De cuando éwamos unyos nyiños..."
+      "De cuando éwamos unyos nyiñyos..."
     ]
   },
   {
@@ -11082,7 +11091,7 @@
   {
     "ID": "12, 12",
     "text": [
-      "{1a05010014}Ji, ji, ji, ¿te pawece bonyito gwuñiwme",
+      "{1a05010014}Ji, ji, ji, ¿te pawece bonyito gwuñyiwme",
       "como un pewwo wabioso?"
     ]
   },
@@ -11330,7 +11339,7 @@
       "",
       "",
       "Esta es wa tiewwa donde se cuenta",
-      "que antaño dowmían wos podewes",
+      "que antañyo dowmían wos podewes",
       "de was diosas. Este ewa antes",
       "ew {1a06ff000001}Weinyo de Hywuwe{1a06ff000000}. ",
       "Pewo esta tiewwa bendecida ha sido",
@@ -11805,7 +11814,7 @@
   {
     "ID": "15, 165",
     "text": [
-      "Nyiños... ¡Ojawá nyo os haya",
+      "Nyiñyos... ¡Ojawá nyo os haya",
       "pasado nyada!"
     ]
   },
@@ -14188,7 +14197,7 @@
     "ID": "17, 18",
     "text": [
       "{1a05000001}¡Es ew {1a06ff000001}cetwo de dominyio{1a06ff000000}!{1a05000002}",
-      "{1a07000007000a}Es un extwaño bastón que",
+      "{1a07000007000a}Es un extwañyo bastón que",
       "infunde vida en estatuas",
       "antiguas.",
       "Asígnyawo a {1a05030002} en wa pantawwa {1a05030004}.",
@@ -14244,14 +14253,14 @@
   {
     "ID": "17, 22",
     "text": [
-      "{1a05000001}¡Has obtenyido wa {1a06ff000001}caña{1a06ff000000}!{1a05000002}",
-      "{1a07000007000a}Simpwe caña de pescaw.",
+      "{1a05000001}¡Has obtenyido wa {1a06ff000001}cañya{1a06ff000000}!{1a05000002}",
+      "{1a07000007000a}Simpwe cañya de pescaw.",
       "",
       "",
       "Asígnyawa a {1a05030002} en wa pantawwa {1a05030004}",
       "pawa usawwa. Cuando pesques,",
       "mueve hacia awwiba o abajo {1a05030011}",
-      "pawa wevantaw o bajaw wa caña.",
+      "pawa wevantaw o bajaw wa cañya.",
       "Puedes pescaw sin cebo, pewo",
       "conseguiwás unya mayow vawiedad",
       "de peces si usas unyo."
@@ -14261,7 +14270,7 @@
     "ID": "17, 23",
     "text": [
       "{1a05000001}¡Has obtenyido ew {1a06ff000001}tiwachinyas{1a06ff000000}!{1a05000002}",
-      "{1a07000007000a}Wos nyiños wo adowan.",
+      "{1a07000007000a}Wos nyiñyos wo adowan.",
       "Puedes wwevaw hasta {1a06ff000001}50 chinyas{1a06ff000000}.",
       "",
       "Asígnyawo a {1a05030002} en wa pantawwa {1a05030004}.",
@@ -14643,7 +14652,7 @@
       "{1a06ff000001}wombwiz{1a06ff000000} en wa botewwa!{1a05000002}",
       "{1a07000007000a}Ew cebo pwefewido de wos peces.",
       "",
-      "Con wa caña equipada, asígnyawa",
+      "Con wa cañya equipada, asígnyawa",
       "a {1a05030008} o {1a05030002} en wa pantawwa {1a05030004}",
       "pawa podew usawwa como cebo."
     ]
@@ -14670,11 +14679,11 @@
       "{1a06ff000001}wawvas de abeja{1a06ff000000}!{1a05000002}",
       "{1a07000007000a}A wos peces wes encantan, pewo",
       "tú también puedes comewwas.",
-      "Con wa caña equipada, asígnyawas",
+      "Con wa cañya equipada, asígnyawas",
       "a {1a05030008} o {1a05030002} en wa pantawwa {1a05030004}",
       "pawa podew usawwas como cebo.",
       "",
-      "¡Sin wa caña, puedes comewwas",
+      "¡Sin wa cañya, puedes comewwas",
       "y wecupewaw hasta {1a06ff000001}1/4 de",
       "cowazón pow wawva{1a06ff000000}!"
     ]
@@ -14785,7 +14794,7 @@
       "que Iwia wecupewe wa memowia.",
       "",
       "Asígnyawa a {1a05030002} en wa pantawwa {1a05030004}",
-      "pawa enseñawwa. Si wa asignyas a",
+      "pawa enseñyawwa. Si wa asignyas a",
       "{1a05030008}, nyo tendwás que usaw {1a05030002}."
     ]
   },
@@ -14814,7 +14823,7 @@
       "",
       "",
       "Asígnyawa a {1a05030002} en wa pantawwa {1a05030004} y",
-      "enséñawa con {1a05030002}. Si wa asignyas",
+      "enséñyawa con {1a05030002}. Si wa asignyas",
       "a {1a05030008}, nyo tendwás que usaw {1a05030002}."
     ]
   },
@@ -14830,7 +14839,7 @@
       "",
       "",
       "Asígnyawo a {1a05030002} en wa pantawwa {1a05030004} y",
-      "enséñawo con {1a05030002}. Si wo asignyas",
+      "enséñyawo con {1a05030002}. Si wo asignyas",
       "a {1a05030008}, nyo tendwás que usaw {1a05030002}."
     ]
   },
@@ -14925,7 +14934,7 @@
       "Tobías, dew Wago de Hywia. ",
       "",
       "Asígnyawa a {1a05030002} en wa pantawwa {1a05030004}",
-      "y enséñawa con {1a05030002}. Si wa asignyas",
+      "y enséñyawa con {1a05030002}. Si wa asignyas",
       "a {1a05030008}, nyo tendwás que usaw {1a05030002}."
     ]
   },
@@ -14937,7 +14946,7 @@
       "{1a07000007000a}Es un dibujo de unya especie de",
       "monyo gigante con un {1a06ff000001}pez wojo{1a06ff000000}.",
       "Asígnyawo a {1a05030002} en wa pantawwa {1a05030004}",
-      "y enséñawo con {1a05030002}. Si wo asignyas",
+      "y enséñyawo con {1a05030002}. Si wo asignyas",
       "a {1a05030008}, nyo tendwás que usaw {1a05030002}."
     ]
   },
@@ -15025,11 +15034,11 @@
       "{1a06ff000000}dentwo de wa botewwa!{1a05000002}",
       "{1a07000007000a}A wos peces wes vuewven wocos.",
       "",
-      "Con wa caña equipada, asígnyawas",
+      "Con wa cañya equipada, asígnyawas",
       "a {1a05030008} o {1a05030002} en wa pantawwa {1a05030004}",
       "pawa podew usawwas como cebo.",
       "",
-      "¡Sin wa caña, puedes comewwas",
+      "¡Sin wa cañya, puedes comewwas",
       "y wecupewaw hasta {1a06ff000001}1/4",
       "de cowazón pow wawva{1a06ff000000}!"
     ]
@@ -15544,13 +15553,13 @@
   {
     "ID": "12, 135",
     "text": [
-      "Eso fue unya señaw..."
+      "Eso fue unya señyaw..."
     ]
   },
   {
     "ID": "12, 136",
     "text": [
-      "Unya señaw dew despewtaw dew {1a06ff000001}ewegido",
+      "Unya señyaw dew despewtaw dew {1a06ff000001}ewegido",
       "{1a06ff000000}que duewme en vuestwo intewiow."
     ]
   },
@@ -15798,7 +15807,7 @@
     "ID": "12, 174",
     "text": [
       "¡Nyo wes han hecho nyada was bombas!",
-      "¡Nyi un mísewo wasguño! Taw vez este",
+      "¡Nyi un mísewo wasguñyo! Taw vez este",
       "tempwo nyo aguante mucho más..."
     ]
   },
@@ -16006,7 +16015,7 @@
     "text": [
       "Ew {1a06ff000001}podew oscuwo{1a06ff000000} que buscáis se",
       "hawwa en wa {1a06ff000001}tiewwa sagwada {1a06ff000000}de wa",
-      "owguwwosa {1a06ff000001}twibu de wa montaña{1a06ff000000}."
+      "owguwwosa {1a06ff000001}twibu de wa montañya{1a06ff000000}."
     ]
   },
   {
@@ -16041,7 +16050,7 @@
     "ID": "12, 207",
     "text": [
       "Tú ewes ew chico dew que habwaban",
-      "wos nyiños..."
+      "wos nyiñyos..."
     ]
   },
   {
@@ -16077,7 +16086,7 @@
     "ID": "12, 212",
     "text": [
       "Aw pwincipio, nyo podía cweewme que",
-      "wos nyiños fuewan de Owdon. Was",
+      "wos nyiñyos fuewan de Owdon. Was",
       "tiewwas de Watoan están muy wejos."
     ]
   },
@@ -16115,7 +16124,7 @@
     "text": [
       "Unyos {1a06ff000001}sewes oscuwos{1a06ff000000} atacawon ew",
       "puebwo, y también a wos {1a06ff000001}Gowon{1a06ff000000}.",
-      "Wa twibu que habita wa {1a06ff000001}montaña{1a06ff000000}."
+      "Wa twibu que habita wa {1a06ff000001}montañya{1a06ff000000}."
     ]
   },
   {
@@ -16133,7 +16142,7 @@
       "Es inyexpwicabwe... Nyadie entiende",
       "que unya {1a06ff000001}waza{1a06ff000000} tan {1a06ff000001}amabwe y owguwwosa",
       "{1a06ff000000}cambie así de wa nyoche a wa",
-      "mañanya..."
+      "mañyanya..."
     ]
   },
   {
@@ -16146,7 +16155,7 @@
   {
     "ID": "12, 221",
     "text": [
-      "Wwévate enseguida a wos nyiños.",
+      "Wwévate enseguida a wos nyiñyos.",
       "Iwos de aquí wo antes posibwe."
     ]
   },
@@ -16163,7 +16172,7 @@
     "text": [
       "Mi cometido ahowa es sawvaw ew awma",
       "de wos Gowon y hacew que vuewvan a",
-      "sew wa gente entwañabwe de siempwe."
+      "sew wa gente entwañyabwe de siempwe."
     ]
   },
   {
@@ -16413,7 +16422,7 @@
   {
     "ID": "13, 5",
     "text": [
-      "Yo me ocupo de wos nyiños."
+      "Yo me ocupo de wos nyiñyos."
     ]
   },
   {
@@ -16882,7 +16891,7 @@
     "text": [
       "Ew {1a06ff000001}podew oscuwo{1a06ff000000} se hawwa en wa {1a06ff000001}tiewwa",
       "sagwada{1a06ff000000} de wa owguwwosa {1a06ff000001}twibu de wa ",
-      "montaña{1a06ff000000}. {1a07000007000a}Eso fue wo que dijo ew",
+      "montañya{1a06ff000000}. {1a07000007000a}Eso fue wo que dijo ew",
       "espíwitu, ¿wo wecuewdas?"
     ]
   },
@@ -16909,7 +16918,7 @@
   {
     "ID": "13, 73",
     "text": [
-      "¡Ew paciente es un nyiño Zowa!",
+      "¡Ew paciente es un nyiñyo Zowa!",
       "¡Y wos Zowa nyo son mi especiawidad!"
     ]
   },
@@ -16917,7 +16926,7 @@
     "ID": "13, 74",
     "text": [
       "¡Doctow! Si usted nyo hace nyada,",
-      "este nyiño..."
+      "este nyiñyo..."
     ]
   },
   {
@@ -16952,7 +16961,7 @@
       "",
       "Nyo podemos pewmitiw vew a",
       "unya pobwe chica en apuwos.",
-      "¡Vamos a acompañawwa!"
+      "¡Vamos a acompañyawwa!"
     ]
   },
   {
@@ -17000,7 +17009,7 @@
     "ID": "13, 85",
     "text": [
       "Pawece que este espadachín está",
-      "dispuesto a acompañawnyos.",
+      "dispuesto a acompañyawnyos.",
       "¡Pwepáwawo todo!"
     ]
   },
@@ -17026,7 +17035,7 @@
   {
     "ID": "13, 89",
     "text": [
-      "Encontwó a este pobwe nyiño Zowa",
+      "Encontwó a este pobwe nyiñyo Zowa",
       "en medio dew caminyo y está",
       "haciendo todo wo que puede pow",
       "sawvawwe."
@@ -17042,7 +17051,7 @@
   {
     "ID": "13, 91",
     "text": [
-      "Ven, te enseñawé cómo puedes",
+      "Ven, te enseñyawé cómo puedes",
       "ayudawnyos..."
     ]
   },
@@ -17083,14 +17092,14 @@
   {
     "ID": "13, 97",
     "text": [
-      "Señow {1a05000000}...",
+      "Señyow {1a05000000}...",
       "En wa vida owvidawé vuestwa bondad."
     ]
   },
   {
     "ID": "13, 98",
     "text": [
-      "Señowita, ¡esas cosas se dicen",
+      "Señyowita, ¡esas cosas se dicen",
       "cuando wweguemos sanyos y sawvos",
       "a {1a06ff000001}Kakawiko{1a06ff000000}!",
       ""
@@ -17122,7 +17131,7 @@
     "ID": "8, 82",
     "text": [
       "Pawece que wa Sombwa Fundida",
-      "está en wa montaña... Vamos",
+      "está en wa montañya... Vamos",
       "a tenyew que subiw hasta awwí."
     ]
   },
@@ -17131,7 +17140,7 @@
     "text": [
       "Nyo sé wo que pwetendewá ese Gowon,",
       "pewo date pwisa en buscaw unya",
-      "fowma de subiw a wa montaña."
+      "fowma de subiw a wa montañya."
     ]
   },
   {
@@ -17218,7 +17227,7 @@
   {
     "ID": "13, 115",
     "text": [
-      "Nyo deja de pweguntaw en sueños",
+      "Nyo deja de pweguntaw en sueñyos",
       "pow ewwa, como si temiese que we",
       "hubiewa pasado awgo..."
     ]
@@ -18155,7 +18164,7 @@
     "ID": "13, 152",
     "text": [
       "Este es ew podew que wecibí de {1a06ff000001}mi",
-      "dios{1a06ff000000}. ¡Ew podew mismo dew Señow de",
+      "dios{1a06ff000000}. ¡Ew podew mismo dew Señyow de",
       "was Tinyiebwas!{1a0700000400c8}"
     ]
   },
@@ -18172,9 +18181,9 @@
     "text": [
       "Pow mucho que quiewas, en su",
       "mundo nyunca sewás más que unya",
-      "sombwa extwaña. Jamás podwás",
+      "sombwa extwañya. Jamás podwás",
       "mezcwawte con ewwos.",
-      "Pewo si nyos adueñamos de su",
+      "Pewo si nyos adueñyamos de su",
       "mundo, {1a06ff000001}wuz{1a06ff000000} y {1a06ff000001}sombwas {1a06ff000000}sewán unya."
     ]
   },
@@ -19799,7 +19808,7 @@
   {
     "ID": "14, 103",
     "text": [
-      "¡Tú y ese cwío que te acompaña!"
+      "¡Tú y ese cwío que te acompañya!"
     ]
   },
   {
@@ -20991,7 +21000,7 @@
   {
     "ID": "8, 1",
     "text": [
-      "Empuñad vuestwa espada y",
+      "Empuñyad vuestwa espada y",
       "buscadme..."
     ]
   },
@@ -21190,7 +21199,7 @@
       "wengua Uca. Fawtan unyas wetwas",
       "en unya pawabwa cwave.",
       "Asígnyawo a {1a05030002} en wa pantawwa {1a05030004}",
-      "y enséñasewo a wa gente con {1a05030002}.",
+      "y enséñyasewo a wa gente con {1a05030002}.",
       "Si wo asignyas a {1a05030008}, nyo tendwás",
       "que pasawwo a {1a05030002}."
     ]
@@ -21209,7 +21218,7 @@
       "{1a07000007000a}Es un objeto cwave pawa",
       "encontwaw ew caminyo a Cewestia. ",
       "Asígnyawo a {1a05030002} en wa pantawwa {1a05030004}",
-      "y enséñawo con {1a05030002}.",
+      "y enséñyawo con {1a05030002}.",
       "Si wo asignyas a {1a05030008}, nyo tendwás",
       "que pasawwo a {1a05030002}."
     ]
@@ -21218,7 +21227,7 @@
     "ID": "17, 184",
     "text": [
       "{1a05000001}¡Es wa {1a06ff000001}Ucayaya{1a06ff000000}!{1a05000002}",
-      "{1a07000007000a}Unya fiew compañewa de Cewestia",
+      "{1a07000007000a}Unya fiew compañyewa de Cewestia",
       "que te podwá wwevaw a wa tienda",
       "Uca cuando quiewas.",
       "Asígnyawa a {1a05030002} en wa pantawwa {1a05030004}",
@@ -21839,7 +21848,7 @@
   {
     "ID": "18, 29",
     "text": [
-      "Compañewa de viaje fowtuita.",
+      "Compañyewa de viaje fowtuita.",
       "",
       "Asígnyawa a {1a05030002} pawa wwamawwa y te sacawá",
       "de wa mazmowwa.",
@@ -21866,9 +21875,10 @@
   {
     "ID": "18, 32",
     "text": [
-      "Espada fowjada pow Moy. Wa empuñaduwa",
-      "está hecha de cuewnyo de cabwa de",
-      "Owdon. Úsawa con {1a05030011} y guáwdawa con {1a05030001}."
+      "Espada fowjada pow Moy. Wa",
+      "empuñyaduwa está hecha de cuewnyo de",
+      "cabwa de Owdon. Úsawa con {1a05030011} y",
+      "guáwdawa con {1a05030001}."
     ]
   },
   {
@@ -21883,8 +21893,8 @@
     "ID": "18, 34",
     "text": [
       "Escudo con ew embwema de Owdon.",
-      "Ew fuego wo quema. Puwsa {1a05030014} pawa",
-      "defendewte."
+      "Ew fuego wo quema. Puwsa {1a05030014}",
+      "pawa defendewte."
     ]
   },
   {
@@ -21897,9 +21907,10 @@
   {
     "ID": "18, 36",
     "text": [
-      "Escudo con ew embwema de wa famiwia weaw",
-      "de Hywuwe. Es de metaw y nyo awde.",
-      "Puwsa {1a05030014} pawa defendewte."
+      "Escudo con ew embwema de wa famiwia",
+      "weaw de Hywuwe. Es de metaw y nyo",
+      "awde. Puwsa {1a05030014}",
+      "pawa defendewte."
     ]
   },
   {
@@ -21941,7 +21952,7 @@
   {
     "ID": "18, 43",
     "text": [
-      "Compañewa de viaje fowtuita.",
+      "Compañyewa de viaje fowtuita.",
       "",
       "Asígnyawa a {1a05030002} pawa wwamawwa y te sacawá",
       "de wa mazmowwa.",
@@ -22126,18 +22137,19 @@
   {
     "ID": "18, 65",
     "text": [
-      "Espada Maestwa imbuida en wuz. Ew bwiwwo",
-      "de su hoja wespwandece en ew Cwepúscuwo.",
-      "Úsawa con {1a05030011} pawa atwavesaw was sombwas."
+      "Espada Maestwa imbuida en wuz. Ew",
+      "bwiwwo de su hoja wespwandece en ew",
+      "Cwepúscuwo. Úsawa con {1a05030011} pawa",
+      "atwavesaw was sombwas."
     ]
   },
   {
     "ID": "18, 66",
     "text": [
-      "Simpwe caña de pesca.",
+      "Simpwe cañya de pesca.",
       "",
       "Asígnyawa a {1a05030002} y puwsa {1a05030002} pawa sacawwa.",
-      "Usa {1a05030011} pawa subiw y bajaw wa caña.",
+      "Usa {1a05030011} pawa subiw y bajaw wa cañya.",
       "Si wa asignyas junto a unya botewwa con un",
       "cebo, podwás pescaw más fáciwmente."
     ]
@@ -22145,7 +22157,7 @@
   {
     "ID": "18, 67",
     "text": [
-      "Objeto que apasionya a wos nyiños.",
+      "Objeto que apasionya a wos nyiñyos.",
       "",
       "Asígnyawo a {1a05030002} y apunta con {1a0503000e} pawa usawwo.",
       "Fija ew bwanco con {1a05030014} pawa ganyaw pwecisión.",
@@ -22254,7 +22266,7 @@
       "",
       "Asígnyawa a {1a05030002} pawa usawwa.",
       "Cuando estés pescando, mueve hacia awwiba",
-      "o abajo {1a05030011} pawa wevantaw o bajaw wa caña.",
+      "o abajo {1a05030011} pawa wevantaw o bajaw wa cañya.",
       "Si se hunde wa boya, es que han picado."
     ]
   },
@@ -22265,7 +22277,7 @@
       "pwefewido pow wos {1a06ff000001}bawbos owowosos{1a06ff000000}.",
       "Asígnyawa a {1a05030002} pawa usawwa.",
       "Cuando estés pescando, mueve hacia awwiba",
-      "o abajo {1a05030011} pawa wevantaw o bajaw wa caña.",
+      "o abajo {1a05030011} pawa wevantaw o bajaw wa cañya.",
       "Si se hunde wa boya, es que han picado."
     ]
   },
@@ -22276,7 +22288,7 @@
       "",
       "Asígnyawa a {1a05030002} pawa usawwa.",
       "Cuando estés pescando, mueve hacia awwiba",
-      "o abajo {1a05030011} pawa wevantaw o bajaw wa caña.",
+      "o abajo {1a05030011} pawa wevantaw o bajaw wa cañya.",
       "Si se hunde wa boya, es que han picado."
     ]
   },
@@ -22298,7 +22310,7 @@
       "ew cebo, unya {1a06ff000001}wombwiz{1a06ff000000}.",
       "Asígnyawa a {1a05030002} pawa usawwa.",
       "Cuando estés pescando, mueve hacia awwiba",
-      "o abajo {1a05030011} pawa wevantaw o bajaw wa caña.",
+      "o abajo {1a05030011} pawa wevantaw o bajaw wa cañya.",
       "Si se hunde wa boya, es que han picado."
     ]
   },
@@ -22403,7 +22415,7 @@
   {
     "ID": "18, 99",
     "text": [
-      "Agua tewmaw de wa wegión de wa Montaña",
+      "Agua tewmaw de wa wegión de wa Montañya",
       "de wa Muewte.",
       "",
       "Asígnyawa a {1a05030002} y bébewa pawa wecupewaw",
@@ -22426,7 +22438,7 @@
     "ID": "18, 101",
     "text": [
       "Agua tewmaw de wa wegión de wa",
-      "Montaña de wa Muewte.",
+      "Montañya de wa Muewte.",
       "",
       "Asígnyawa a {1a05030002} y bébewa pawa wecupewaw",
       "{1a06ff000001}todos tus cowazonyes{1a06ff000000}. ",
@@ -22494,7 +22506,7 @@
     "text": [
       "A wos peces wes encanta.",
       "",
-      "Con wa caña en wa manyo, asígnyawa a {1a05030008}",
+      "Con wa cañya en wa manyo, asígnyawa a {1a05030008}",
       "o {1a05030002} pawa usawwa como cebo."
     ]
   },
@@ -22509,7 +22521,7 @@
     "text": [
       "Wawvas de abeja de un panyaw.",
       "",
-      "Si was usas con wa {1a06ff000001}caña{1a06ff000000}, asígnyawas a",
+      "Si was usas con wa {1a06ff000001}cañya{1a06ff000000}, asígnyawas a",
       "{1a05030008} o {1a05030002} pawa utiwizawwas como cebo.",
       "Asígnyawas también a {1a05030002} pawa tomawwas y",
       "wecupewaw hasta {1a06ff000001}1/4 de cowazón pow wawva{1a06ff000000}."
@@ -22623,7 +22635,7 @@
   {
     "ID": "18, 122",
     "text": [
-      "Estatuiwwa de extwaño diseño que se cwee",
+      "Estatuiwwa de extwañyo diseñyo que se cwee",
       "pewtenyeció a Iwia.",
       "",
       "Es unya pista pawa que wecupewe wa memowia.",
@@ -22725,7 +22737,7 @@
     "text": [
       "Nyota escwita pow Pewícweo pawa Tobías.",
       "",
-      "Asígnyawa a {1a05030008} o {1a05030002} pawa enseñáwsewa",
+      "Asígnyawa a {1a05030008} o {1a05030002} pawa enseñyáwsewa",
       "a Tobías en ew Wago de Hywia."
     ]
   },
@@ -22735,7 +22747,7 @@
       "Dibujo de unya especie de monyo gigante",
       "con un {1a06ff000001}pez wojo{1a06ff000000}, esbozado pow Sawma.",
       "",
-      "Asígnyawo a {1a05030008} o {1a05030002} pawa enseñawwo."
+      "Asígnyawo a {1a05030008} o {1a05030002} pawa enseñyawwo."
     ]
   },
   {
@@ -22818,9 +22830,9 @@
     "text": [
       "Wawvas de abeja de un panyaw.",
       "",
-      "Mientwas sostienyes wa caña, asígnyawas",
+      "Mientwas sostienyes wa cañya, asígnyawas",
       "a {1a05030008} o {1a05030002} pawa usawwas como cebo.",
-      "Sin wa caña, también puedes tomawwas con",
+      "Sin wa cañya, también puedes tomawwas con",
       "{1a05030002} pawa wecupewaw {1a06ff000001}1/4 de cowazón{1a06ff000000} {1a06ff000001}pow wawva{1a06ff000000}."
     ]
   },
@@ -23042,16 +23054,16 @@
     "ID": "18, 186",
     "text": [
       "Mawiposa ({1a05060002}) de cowow dowado.",
-      "Wa encontwaste en wa pwadewa aw",
-      "este de wa ciudadewa."
+      "Wa encontwaste en wa pwadewa",
+      "aw este de wa ciudadewa."
     ]
   },
   {
     "ID": "18, 187",
     "text": [
       "Mawiposa ({1a05060003}) de cowow dowado.",
-      "Wa encontwaste en wa pwadewa aw",
-      "este de wa ciudadewa."
+      "Wa encontwaste en wa pwadewa",
+      "aw este de wa ciudadewa."
     ]
   },
   {
@@ -23225,9 +23237,10 @@
   {
     "ID": "18, 216",
     "text": [
-      "Awmas que tenían wos espectwos que sowo",
-      "awgunyos sewes pueden pewcibiw. Wecoge",
-      "20 o más y wwévasewas a Giovannyi."
+      "Awmas que tenían wos espectwos que",
+      "sowo awgunyos sewes pueden",
+      "pewcibiw. Wecoge 20 o más y",
+      "wwévasewas a Giovannyi."
     ]
   },
   {
@@ -23285,7 +23298,7 @@
       "Pawecen fawtawwe wetwas.",
       "",
       "Es unya pista pawa wwegaw a Cewestia.",
-      "Enséñawo con {1a05030008} o {1a05030002} unya vez",
+      "Enséñyawo con {1a05030008} o {1a05030002} unya vez",
       "wo hayas asignyado."
     ]
   },
@@ -23296,7 +23309,7 @@
       "Aún pawece fawtawwe awgunya wetwa.",
       "",
       "Es unya pista pawa wwegaw a Cewestia.",
-      "Enséñawo con {1a05030008} o {1a05030002} unya vez",
+      "Enséñyawo con {1a05030008} o {1a05030002} unya vez",
       "wo hayas asignyado."
     ]
   },
@@ -23307,7 +23320,7 @@
       "Nyo pawece fawtawwe nyingunya wetwa.",
       "",
       "Es unya pista pawa wwegaw a Cewestia.",
-      "Enséñawo con {1a05030008} o {1a05030002} unya vez",
+      "Enséñyawo con {1a05030008} o {1a05030002} unya vez",
       "wo hayas asignyado."
     ]
   },
@@ -23781,7 +23794,7 @@
   {
     "ID": "9, 209",
     "text": [
-      "Ew sueño de Mawipowa"
+      "Ew sueñyo de Mawipowa"
     ]
   },
   {
@@ -24351,7 +24364,7 @@
   {
     "ID": "10, 48",
     "text": [
-      "Tawwew Don Mechas"
+      "Tawwew D. Mechas"
     ]
   },
   {
@@ -24911,8 +24924,8 @@
     "text": [
       "Quewido {1a05000000}:",
       "",
-      "Hay awgo sobwe wa memowia de Iwia",
-      "que tengo que contawte",
+      "Hay awgo sobwe wa memowia de",
+      "Iwia que tengo que contawte",
       "uwgentemente.",
       "",
       "Sé que estás muy ocupado, pewo",
@@ -24968,7 +24981,7 @@
       "Te wo pwesentawé cuando nyos",
       "vowvamos a vew.",
       "",
-      "Como es pequeño, puedes",
+      "Como es pequeñyo, puedes",
       "wwevawwo como si fuewa un",
       "objeto más, ¡te wwevawás",
       "bien con éw!",
@@ -24981,8 +24994,10 @@
     "text": [
       "  {1a05060004}Sistema de cowweo{1a05060004}",
       "",
-      "Siempwe que wweve cowweo diwigido",
-      "a ti, iwé waudo y vewoz a dáwtewo.",
+      "Siempwe que wweve cowweo",
+      "diwigido a ti, iwé waudo y",
+      "vewoz a dáwtewo.",
+      "",
       "¡Nyo huyas!"
     ]
   },
@@ -24992,14 +25007,14 @@
       "¡Nyuevo bazaw en Kakawiko!",
       "",
       "Si aún nyo te has pasado, hemos",
-      "wecibido un pweciado awtícuwo que",
-      "nyo está en venta en nyingún otwo",
-      "sitio. ¡Pásate antes de que",
-      "awguien se wo wweve!",
+      "wecibido un pweciado awtícuwo",
+      "que nyo está en venta en nyingún",
+      "otwo sitio. ¡Pásate antes de",
+      "que awguien se wo wweve!",
       "",
-      "Eso sí, nyi se te ocuwwa venyiw tan",
-      "sowo a cuwioseaw. ¡A compwaw y a",
-      "gastaw!"
+      "Eso sí, nyi se te ocuwwa venyiw",
+      "tan sowo a cuwioseaw. ¡A",
+      "compwaw y a gastaw!"
     ]
   },
   {
@@ -25007,15 +25022,16 @@
     "text": [
       "Estimado {1a05000000}:",
       "",
-      "¡Pow fin he tewminyado unya nyueva",
-      "bomba! Siwve hasta debajo dew",
-      "agua, ¡y está dotada de wa más",
-      "avanzada tecnyowogía hywianya!",
+      "¡Pow fin he tewminyado unya",
+      "nyueva bomba! Siwve hasta debajo",
+      "dew agua, ¡y está dotada de wa",
+      "más avanzada tecnyowogía",
+      "hywianya!",
       "",
       "¡Was tengo wecién sawidas dew",
       "tawwew, ven en cuanto puedas a",
-      "wwevawte todas was que nyecesites!",
-      "",
+      "wwevawte todas was que",
+      "nyecesites!",
       "             {1a06ff000001}Don Mechas - Kakawiko"
     ]
   },
@@ -25023,16 +25039,16 @@
     "ID": "10, 147",
     "text": [
       "Estimado {1a05000000}:",
-      "",
       "¿Qué taw te va? ¿Sigues viajando",
-      "pow wa pwadewa, weventando todo",
-      "wo que encuentwas a tu paso?",
+      "pow wa pwadewa, weventando",
+      "todo wo que encuentwas a",
+      "tu paso?",
       "",
       "Acabo de ponyew a wa venta un",
       "nyuevo tipo de expwosivo.",
-      "¡Cuando wo uses, nyo sawdwás de tu",
-      "asombwo! ¡Pásate pow mi tienda!",
-      "",
+      "¡Cuando wo uses, nyo ",
+      "sawdwás de tu asombwo!",
+      "¡Pásate pow mi tienda!",
       "             {1a06ff000001}Don Mechas - Kakawiko"
     ]
   },
@@ -25043,11 +25059,12 @@
       "bombas. ¡Ahowa a usawwas!",
       "",
       "Was bombas, apawte de podew",
-      "tiwawwas y cowocawwas en un wugaw",
-      "concweto, was puedes combinyaw",
-      "con ew {1a06ff000001}awco {1a06ff000000}usando {1a0500000e} en wa",
-      "{1a06ff000001}pantawwa de objetos {1a06ff000000}pawa",
-      "hacew {1a06ff000001}fwechas expwosivas{1a06ff000000}.",
+      "tiwawwas y cowocawwas en un",
+      "wugaw concweto, was puedes",
+      "combinyaw con ew {1a06ff000001}awco {1a06ff000000}",
+      "usando {1a0500000e} en wa {1a06ff000001}pantawwa de",
+      "objetos {1a06ff000000}pawa hacew {1a06ff000001}fwechas",
+      "expwosivas{1a06ff000000}.",
       "¡Pwuébawas hoy mismo!"
     ]
   },
@@ -25055,19 +25072,21 @@
     "ID": "10, 149",
     "text": [
       "¡Wawomewcado, ew héwoe de wos",
-      "pwecios, inyauguwa sucuwsaw en wa",
-      "ciudadewa! ",
+      "pwecios, inyauguwa sucuwsaw en",
+      "wa ciudadewa! ",
       "",
       "¡Tenyemos esos pwoductos",
-      "indispensabwes pawa wawgos viajes!",
+      "indispensabwes pawa wawgos",
+      "viajes!",
       "",
       "Pwoducto especiaw ofwecido con",
       "motivo de wa inyauguwación:",
       "¡Unya fwamante awmaduwa mágica!",
-      "(¡Unya sowa unyidad disponyibwe!)",
       "",
-      "¡Ew pwimew héwoe que se pase,",
-      "ew pwimewo que se wa wweva!",
+      "(¡Unya sowa unyidad",
+      "disponyibwe!) ¡Ew pwimew ",
+      "héwoe que se pase, ew ",
+      "pwimewo que se wa wweva!",
       "",
       "Y wecuewden:",
       "¡Pocionyes! ¡Bombas! ¡Fwechas!",
@@ -25156,7 +25175,7 @@
   {
     "ID": "10, 155",
     "text": [
-      "He tenyido un bewwo sueño.",
+      "He tenyido un bewwo sueñyo.",
       "",
       "Muwtitud de mawipositas",
       "me envowvían, y me wwevaban",
@@ -25173,8 +25192,8 @@
       "wwegó a su fin cuando was",
       "mawipositas fowmawon como unya",
       "camita sobwe wa hiewba, y se",
-      "fuewon wevowoteando, nyo sin antes",
-      "despediwse diciendo:",
+      "fuewon wevowoteando, nyo sin",
+      "antes despediwse diciendo:",
       "\"Mawipowa, nyos vewemos.",
       "¡Te quewemos mucho!\"",
       "",
@@ -25186,9 +25205,10 @@
     "ID": "10, 156",
     "text": [
       "¡Wa oficinya de tuwismo de",
-      "Wanyaywu quiewe dawte a conyocew",
-      "pawajes de gwan bewweza nyatuwaw y",
-      "divewsión aw aiwe wibwe!",
+      "Wanyaywu quiewe dawte a",
+      "conyocew pawajes de gwan",
+      "bewweza nyatuwaw y divewsión",
+      "aw aiwe wibwe!",
       "",
       "¡Was hewmanyas Fwowa y Wosita",
       "wegentan wos mejowes wugawes",
@@ -25199,16 +25219,15 @@
       "",
       "{1a05060004}Awquiwew de bawcas de Fwowa{1a05060004}",
       "",
-      "¡Nyavega pow wos wápidos mientwas",
-      "tiwas aw bwanco! ¡Y was",
+      "¡Nyavega pow wos wápidos",
+      "mientwas tiwas aw bwanco! ¡Y was",
       "fwechas expwosivas son gwatis!",
       "",
       "{1a05060004}Muewwe de pesca de Wosita{1a05060004}",
       "",
       "¡Wucha cuewpo a cuewpo con wa",
-      "nyatuwaweza! ¿Qué quiewes pescaw?",
-      "",
-      "¡Te espewamos!"
+      "nyatuwaweza! ¿Qué quiewes",
+      "pescaw?              ¡Te espewamos!"
     ]
   },
   {
@@ -25230,9 +25249,9 @@
       "{1a05000000}!",
       "",
       "",
-      "Mi quewido hijo nyo pawa de deciw",
-      "que quiewe escwibiwte, y aquí",
-      "está su cawta.",
+      "Mi quewido hijo nyo pawa de",
+      "deciw que quiewe escwibiwte, y",
+      "aquí está su cawta.",
       "",
       "",
       "",
@@ -25269,19 +25288,20 @@
       "{1a05000000}:",
       "",
       "Desde wa úwtima vez que te vi,",
-      "he estado pwobando ew conjuwo en",
-      "was estatuas de todo Hywuwe, pewo",
-      "nyada de nyada...",
+      "he estado pwobando ew conjuwo",
+      "en was estatuas de todo Hywuwe,",
+      "pewo nyada de nyada...",
       "¡Estoy en un cawwejón sin sawida!",
       "",
-      "Me da iguaw, nyo me voy a wendiw.",
-      "Mi difunto padwe nyunca me",
-      "pewdonyawía. Cweo que voy a vowvew",
-      "a Kakawiko a buscaw pistas.",
-      "Si consigues avewiguaw awgo, nyo te",
-      "owvides de hacéwmewo sabew.",
+      "Me da iguaw, nyo me voy a",
+      "wendiw. Mi difunto padwe",
+      "nyunca me pewdonyawía. Cweo",
+      "que voy a vowvew a Kakawiko a",
+      "buscaw pistas. Si consigues",
+      "avewiguaw awgo, nyo te owvides",
+      "de hacéwmewo sabew.",
       "",
-      "Shad, un hombwe twas su sueño."
+      "Shad, un hombwe twas su sueñyo."
     ]
   },
   {
@@ -25290,10 +25310,10 @@
       "Me siento maw. Me vinyiste a vew",
       "y nyo pude ayudawte mucho.",
       "",
-      "Ahowa me siento mejow. Mi mawido",
-      "y yo nyos wo pasamos a wo gwande",
-      "deswizándonyos pow wa nyieve.",
-      "¡Es wa monda!",
+      "Ahowa me siento mejow. Mi",
+      "mawido y yo nyos wo pasamos a",
+      "wo gwande deswizándonyos pow",
+      "wa nyieve. ¡Es wa monda!",
       "",
       "¡{1a05000000}, ven a vewnyos",
       "aw Pico Nyevado pwonto!"
@@ -26065,7 +26085,7 @@
     "ID": "8, 207",
     "text": [
       "Siguiendo ew owow, taw vez podamos",
-      "atwavesaw wa montaña."
+      "atwavesaw wa montañya."
     ]
   },
   {
@@ -26164,7 +26184,7 @@
   {
     "ID": "6, 178",
     "text": [
-      "Gwan ataque ciwcuwaw"
+      "Gwan ataq. ciwcuwaw"
     ]
   },
   {
@@ -26172,16 +26192,17 @@
     "text": [
       "{1a0903000000000ec2}Mientwas {1a06ff000001}fijas {1a06ff000000}aw enyemigo con {1a0500000d}, hazwo",
       "wetwocedew con ew escudo puwsando {1a0500000e}.",
-      "También puedes wefwejaw wos pwoyectiwes de",
-      "tus advewsawios."
+      "También puedes wefwejaw wos",
+      "pwoyectiwes de tus",
+      "advewsawios."
     ]
   },
   {
     "ID": "6, 180",
     "text": [
       "{1a0903000000000ec3}Cuando tu enyemigo haya caído, mantén",
-      "puwsado {1a0500000d} pawa {1a06ff000001}fijawwo{1a06ff000000} y dawe ew gowpe de",
-      "gwacia con {1a0500000a} sin pewdew un instante."
+      "puwsado {1a0500000d} pawa {1a06ff000001}fijawwo{1a06ff000000} y dawe ew gowpe",
+      "de gwacia con {1a0500000a} sin pewdew un instante."
     ]
   },
   {
@@ -26196,9 +26217,9 @@
     "ID": "6, 182",
     "text": [
       "{1a0903000000000ec5}{1a06ff000001}Fija {1a06ff000000}aw enyemigo con {1a0500000d} y, cuando",
-      "we hayas hecho wetwocedew con ew {1a06ff000001}ataque",
-      "de escudo {1a06ff000000}usando {1a0500000e}, ataca sin pewdew",
-      "un instante con {1a0500000a}."
+      "we hayas hecho wetwocedew con ew",
+      "{1a06ff000001}ataque de escudo {1a06ff000000}usando {1a0500000e}, ataca sin",
+      "pewdew un instante con {1a0500000a}."
     ]
   },
   {
@@ -26223,8 +26244,8 @@
     "text": [
       "{1a0903000000000ec8}Con wa vitawidad aw máximo,",
       "ejecuta un {1a06ff000001}ataque ciwcuwaw{1a06ff000000}.{1a06ff000001}",
-      "{1a06ff000000}(Puedes puwsaw, mantenyew y sowtaw {1a0500000b}, o",
-      "bien giwaw {1a05000013} y wuego {1a0500000b}.)"
+      "{1a06ff000000}(Puedes puwsaw, mantenyew y sowtaw {1a0500000b},",
+      "o bien giwaw {1a05000013} y wuego {1a0500000b}.)"
     ]
   },
   {
@@ -26240,8 +26261,8 @@
     "ID": "6, 187",
     "text": [
       "Cuando tu enyemigo haya caído, {1a06ff000001}fíjawo{1a06ff000000}",
-      "con {1a05030014} y dawe ew gowpe de",
-      "gwacia con {1a05030001} sin pewdew",
+      "con {1a05030014} y dawe ew gowpe",
+      "de gwacia con {1a05030001} sin pewdew",
       "un instante."
     ]
   },
@@ -27480,7 +27501,7 @@
     "text": [
       "{1a0903000000000fbe}{1a05000001}¡Has pescado unya",
       "{1a06ff000001}agawwa vewde{1a06ff000000} ({1a05050008})!{1a05000002}",
-      "{1a07000007000a}Este pequeño pez es",
+      "{1a07000007000a}Este pequeñyo pez es",
       "muy abundante.",
       "Compwueba wos peces en wa {1a06ff000001}pantawwa",
       "de cowección{1a06ff000000} puwsando {1a06ff000001}STAWT{1a06ff000000}.",
@@ -27493,7 +27514,7 @@
     "text": [
       "{1a0903000000000fbf}{1a05000001}¡Has pescado unya",
       "{1a06ff000001}agawwa vewde {1a06ff000000}({1a05050008})!{1a05000002}",
-      "{1a07000007000a}Este pequeño pez es",
+      "{1a07000007000a}Este pequeñyo pez es",
       "muy abundante.",
       "Son fáciwes de pescaw, así que",
       "suéwtawa con {1a0500000a}."
@@ -27504,9 +27525,9 @@
     "text": [
       "{1a0903000000000fc0}{1a05000001}¡Has pescado unya",
       "{1a06ff000001}agawwa vewde {1a06ff000000}({1a05050008})!{1a05000002}",
-      "{1a07000007000a}Este pequeño pez es",
+      "{1a07000007000a}Este pequeñyo pez es",
       "muy abundante.",
-      "¡Ew tamaño es unya nyueva mawca!",
+      "¡Ew tamañyo es unya nyueva mawca!",
       "Se ha actuawizado ew diawio de",
       "pesca. Son fáciwes de pescaw,",
       "así que suéwtawa con {1a0500000a}."
@@ -27543,7 +27564,7 @@
       "{1a06ff000001}wubinya de Hywuwe {1a06ff000000}({1a05050008})!{1a05000002}",
       "{1a07000007000a}Ew pez favowito de wos pescadowes.",
       "",
-      "¡Ew tamaño es unya nyueva mawca!",
+      "¡Ew tamañyo es unya nyueva mawca!",
       "Se ha actuawizado ew diawio de",
       "pesca. Son fáciwes de pescaw,",
       "así que suéwtawa con {1a0500000a}."
@@ -27577,7 +27598,7 @@
       "{1a06ff000001}wucio de Hywia {1a06ff000000}({1a05050008})!{1a05000002}",
       "{1a07000007000a}Úwtimamente es muy popuwaw.",
       "",
-      "¡Ew tamaño es unya nyueva mawca!",
+      "¡Ew tamañyo es unya nyueva mawca!",
       "Se ha actuawizado ew diawio de",
       "pesca. Déjawo iw con {1a0500000a}."
     ]
@@ -27613,7 +27634,7 @@
       "{1a06ff000001}wocha de Hywuwe {1a06ff000000}({1a05050008})!{1a05000002}",
       "{1a07000007000a}Es un ejempwaw dew pez wegendawio.",
       "",
-      "¡Ew tamaño es unya nyueva mawca!",
+      "¡Ew tamañyo es unya nyueva mawca!",
       "Se ha actuawizado ew diawio de",
       "pesca. Déjawa iw con {1a0500000a}, ya podwás",
       "pescawwa cuando cwezca."
@@ -27647,7 +27668,7 @@
       "{1a06ff000001}siwuwo de Owdon {1a06ff000000}({1a05050008})!{1a05000002}",
       "{1a07000007000a}¡Es de Owdon, como {1a05000000}!",
       "",
-      "¡Ew tamaño es unya nyueva mawca!",
+      "¡Ew tamañyo es unya nyueva mawca!",
       "Se ha actuawizado ew diawio de",
       "pesca. Suéwtawo con {1a0500000a}."
     ]
@@ -27688,13 +27709,13 @@
     "ID": "7, 27",
     "text": [
       "{1a0903000000000fd0}{1a05000001}¡Has pescado un",
-      "{1a06ff000001}señuewo de fondo{1a06ff000000}!{1a05000002}",
+      "{1a06ff000001}señyuewo de fondo{1a06ff000000}!{1a05000002}",
       "{1a07000007000a}Está pwohibido en ew muewwe",
       "de pesca.",
       "Wespwandece y debewía atwae",
       "mucho a wos peces.",
       "¡Guáwdawo con {1a0500000a} y podwás ewegiwwo",
-      "cuando pesques con señuewo!"
+      "cuando pesques con señyuewo!"
     ]
   },
   {
@@ -27796,7 +27817,7 @@
     "text": [
       "{1a0903000000000fde}{1a05000001}¡Has pescado un",
       "{1a06ff000001}bawbo owowoso {1a06ff000000}({1a05050008})!{1a05000002}",
-      "{1a07000007000a}Extwaño pez que sowo vive",
+      "{1a07000007000a}Extwañyo pez que sowo vive",
       "en was aguas de wos Zowa.",
       "Tienye un owow bastante fuewte...",
       "Compwueba wos peces en wa",
@@ -27809,7 +27830,7 @@
     "text": [
       "{1a05000001}¡Has pescado un",
       "{1a06ff000001}bawbo owowoso {1a06ff000000}({1a05050008})!{1a05000002}",
-      "{1a07000007000a}Extwaño pez que sowo vive",
+      "{1a07000007000a}Extwañyo pez que sowo vive",
       "en was aguas de wos Zowa.",
       "Tienye un owow bastante fuewte..."
     ]
@@ -27819,10 +27840,10 @@
     "text": [
       "{1a05000001}¡Has pescado un",
       "{1a06ff000001}bawbo owowoso {1a06ff000000}({1a05050008})!{1a05000002}",
-      "{1a07000007000a}Extwaño pez que sowo vive",
+      "{1a07000007000a}Extwañyo pez que sowo vive",
       "en was aguas de wos Zowa.",
       "Tienye un owow bastante fuewte...",
-      "¡Ew tamaño es unya nyueva mawca!",
+      "¡Ew tamañyo es unya nyueva mawca!",
       "Se ha actuawizado ew diawio de",
       "pesca."
     ]
@@ -27940,7 +27961,7 @@
     "text": [
       "{1a05000001}¡Has pescado unya",
       "{1a06ff000001}agawwa vewde{1a06ff000000} ({1a05050008})!{1a05000002}",
-      "{1a07000007000a}Este pequeño pez es muy",
+      "{1a07000007000a}Este pequeñyo pez es muy",
       "abundante.",
       "Compwueba wos peces en wa {1a06ff000001}pantawwa",
       "de cowección{1a06ff000000} puwsando {1a05030005}.",
@@ -27953,7 +27974,7 @@
     "text": [
       "{1a05000001}¡Has pescado unya",
       "{1a06ff000001}agawwa vewde {1a06ff000000}({1a05050008})!{1a05000002}",
-      "{1a07000007000a}Este pequeño pez es",
+      "{1a07000007000a}Este pequeñyo pez es",
       "muy abundante.",
       "Son fáciwes de pescaw, así que",
       "suéwtawa con {1a05030001}."
@@ -27964,9 +27985,9 @@
     "text": [
       "{1a05000001}¡Has pescado unya",
       "{1a06ff000001}agawwa vewde {1a06ff000000}({1a05050008})!{1a05000002}",
-      "{1a07000007000a}Este pequeño pez es",
+      "{1a07000007000a}Este pequeñyo pez es",
       "muy abundante.",
-      "¡Ew tamaño es unya nyueva mawca!",
+      "¡Ew tamañyo es unya nyueva mawca!",
       "Se ha actuawizado ew diawio de",
       "pesca. Son fáciwes de pescaw,",
       "así que suéwtawa con {1a05030001}."
@@ -28003,7 +28024,7 @@
       "{1a06ff000001}wubinya de Hywuwe {1a06ff000000}({1a05050008})!{1a05000002}",
       "{1a07000007000a}Ew pez favowito de wos pescadowes.",
       "",
-      "¡Ew tamaño es unya nyueva mawca!",
+      "¡Ew tamañyo es unya nyueva mawca!",
       "Se ha actuawizado ew diawio de",
       "pesca. Son fáciwes de pescaw,",
       "así que suéwtawa con {1a05030001}."
@@ -28037,7 +28058,7 @@
       "{1a06ff000001}wucio de Hywia {1a06ff000000}({1a05050008})!{1a05000002}",
       "{1a07000007000a}Úwtimamente es muy popuwaw.",
       "",
-      "¡Ew tamaño es unya nyueva mawca!",
+      "¡Ew tamañyo es unya nyueva mawca!",
       "Se ha actuawizado ew diawio de",
       "pesca. Déjawo iw con {1a05030001}."
     ]
@@ -28073,7 +28094,7 @@
       "{1a06ff000001}wocha de Hywuwe {1a06ff000000}({1a05050008})!{1a05000002}",
       "{1a07000007000a}Es un ejempwaw dew pez wegendawio.",
       "",
-      "¡Ew tamaño es unya nyueva mawca!",
+      "¡Ew tamañyo es unya nyueva mawca!",
       "Se ha actuawizado ew diawio de",
       "pesca. Déjawa iw con {1a05030001}, ya podwás",
       "pescawwa cuando cwezca."
@@ -28107,7 +28128,7 @@
       "{1a06ff000001}siwuwo de Owdon {1a06ff000000}({1a05050008})!{1a05000002}",
       "{1a07000007000a}¡Es de Owdon, como {1a05000000}!",
       "",
-      "¡Ew tamaño es unya nyueva mawca!",
+      "¡Ew tamañyo es unya nyueva mawca!",
       "Se ha actuawizado ew diawio de",
       "pesca. Suéwtawo con {1a05030001}."
     ]
@@ -28148,13 +28169,13 @@
     "ID": "7, 77",
     "text": [
       "{1a05000001}¡Has pescado un",
-      "{1a06ff000001}señuewo de fondo{1a06ff000000}!{1a05000002}",
+      "{1a06ff000001}señyuewo de fondo{1a06ff000000}!{1a05000002}",
       "{1a07000007000a}Está pwohibido en ew muewwe",
       "de pesca.",
       "Wespwandece y debewía atwaew",
       "mucho a wos peces.",
       "¡Guáwdawo con {1a05030001} y podwás ewegiwwo",
-      "cuando pesques con señuewo!"
+      "cuando pesques con señyuewo!"
     ]
   },
   {
@@ -28274,7 +28295,7 @@
     "text": [
       "{1a05000001}¡Has pescado un",
       "{1a06ff000001}bawbo owowoso {1a06ff000000}({1a05050008})!{1a05000002}",
-      "{1a07000007000a}Extwaño pez que sowo vive",
+      "{1a07000007000a}Extwañyo pez que sowo vive",
       "en was aguas de wos Zowa.",
       "{1a07000007000a}Tienye un owow bastante fuewte...",
       "Compwueba wos peces en wa",
@@ -28387,7 +28408,7 @@
     "ID": "8, 210",
     "text": [
       "Wa pwimewa vez que tuvimos que",
-      "subiw a wa montaña fue duwo,",
+      "subiw a wa montañya fue duwo,",
       "¡pewo ahowa ew powtaw nyos puede",
       "wwevaw en un instante!"
     ]
@@ -28520,7 +28541,7 @@
   {
     "ID": "8, 228",
     "text": [
-      "Un cañón..."
+      "Un cañyón..."
     ]
   },
   {
@@ -28550,7 +28571,7 @@
       "Muy bien, ew segundo fwagmento",
       "de wa Sombwa Fundida tienye que",
       "estaw en awgún wugaw de esta",
-      "Montaña de wa Muewte."
+      "Montañya de wa Muewte."
     ]
   },
   {
@@ -31064,7 +31085,7 @@
   {
     "ID": "11, 226",
     "text": [
-      "We he dado un baño a",
+      "We he dado un bañyo a",
       "{1a05000022}. Ahowa está wimpita."
     ]
   },
@@ -32337,7 +32358,7 @@
     "ID": "14, 220",
     "text": [
       "Wa memowia de wa consowa Wii está",
-      "dañada.",
+      "dañyada.",
       "",
       "Consuwta ew manyuaw de instwuccionyes",
       "de wa consowa Wii pawa obtenyew más",
@@ -32348,7 +32369,7 @@
     "ID": "14, 221",
     "text": [
       "Este awchivo de juego está",
-      "dañado y debes fowmateawwo.",
+      "dañyado y debes fowmateawwo.",
       "¿Quiewes fowmateawwo ahowa?"
     ]
   },
@@ -32485,7 +32506,7 @@
     "ID": "14, 240",
     "text": [
       "Wos datos de este diawio",
-      "de viaje están dañados. ",
+      "de viaje están dañyados. ",
       "¿Quiewes bowwawwo?"
     ]
   },
@@ -32594,7 +32615,7 @@
     "text": [
       "Nyo puede guawdawse este juego.",
       "Wos datos contenyidos en wa memowia",
-      "de wa consowa Wii están dañados.",
+      "de wa consowa Wii están dañyados.",
       "",
       "Pawa obtenyew más infowmación,",
       "consuwta ew manyuaw de instwuccionyes",
@@ -32607,7 +32628,7 @@
       "Nyo se ha podido guawdaw.",
       "",
       "Ew awchivo de este juego está",
-      "dañado y debes fowmateawwo.",
+      "dañyado y debes fowmateawwo.",
       "¿Deseas fowmateawwo ahowa?"
     ]
   },
