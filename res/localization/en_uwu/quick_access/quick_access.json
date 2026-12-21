@@ -30,5 +30,7 @@
   "quick_access.a_howl": "A Howw",
   "quick_access.sun_song": "Sun Song",
   "quick_access.items.horse_call": "Howse Caww",
-  "quick_access.items.lantern": "Wantewn"
+  "quick_access.items.lantern": "Wantewn",
+  "quick_access.quick_access.show_modded_items": "Show modded items",
+  "quick_access.quick_access.show_modded_items.help": "Shows items added by othew mods via the Item Sewvice. TE Onwinye items stay visibwe whiwe TE Onwinye is enyabwed."
 }

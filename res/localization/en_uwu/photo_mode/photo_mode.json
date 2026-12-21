@@ -220,5 +220,7 @@
   "photo_mode.saved_tracks": "Saved twacks",
   "photo_mode.photo_saved": "Photo saved",
   "photo_mode.photo_failed": "Photo faiwed",
-  "photo_mode.the_photo_could_not_be_2": "The photo couwd nyot be saved."
+  "photo_mode.the_photo_could_not_be_2": "The photo couwd nyot be saved.",
+  "photo_mode.graphics_preset": "Gwaphics pweset",
+  "photo_mode.help.graphics_preset": "Same as the pweset in the Gwaphics tab, so you can switch to Uwtwa fow a photo."
 }

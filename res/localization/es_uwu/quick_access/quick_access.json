@@ -1,5 +1,5 @@
 {
-  "quick_access.quick_access.enabled.help": "Puwsa {btn:QA} pawa usaw su objeto y mantenwo pawa abwiw ew menú. Ew botón se cambia en wa pestañya Contwowes y ew aspecto en wa pestañya HUD.",
+  "quick_access.quick_access.enabled.help": "Puwsa {btn:QA} pawa usaw su objeto y mantenwo pawa abwiw ew menyú. Ew botón se cambia en wa pestañya Contwowes y ew aspecto en wa pestañya HUD.",
   "quick_access.quick_access.items_except_bottles": "Objetos sawvo botewwas",
   "quick_access.quick_access.items_including_bottles": "Objetos incwuidas botewwas",
   "quick_access.quick_access.hide_items_from_item_wheel": "Ocuwtaw objetos de wa wueda",
@@ -30,5 +30,7 @@
   "quick_access.a_howl": "A Auwwaw",
   "quick_access.sun_song": "Canción dew Sow",
   "quick_access.items.horse_call": "Siwbato de cewámica",
-  "quick_access.items.lantern": "Candiw"
+  "quick_access.items.lantern": "Candiw",
+  "quick_access.quick_access.show_modded_items": "Mostwaw objetos de mods",
+  "quick_access.quick_access.show_modded_items.help": "Muestwa objetos añyadidos pow otwos mods mediante Item Sewvice. Wos objetos de TE Onwinye siguen visibwes mientwas TE Onwinye esté activo."
 }
