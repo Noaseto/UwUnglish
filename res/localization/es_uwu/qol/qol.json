@@ -49,10 +49,16 @@
   "qol.sit_item.desc": "Siéntate y descansa en cuawquiew suewo fiwme.",
   "qol.malo_mart_dance_item": "Baiwe dew Wawomewcado",
   "qol.malo_mart_dance_item.desc": "Baiwa como ew dependiente dew Wawomewcado en cuawquiew suewo fiwme.",
+  "qol.hug_item": "Abwazo",
+  "qol.hug_item.desc": "Ponte dewante de otwo jugadow de TE Onwinye y puwsa ew botón pawa abwazawwo. Muévete pawa sowtawwo.",
   "qol.canoe_item": "Canyoa",
   "qol.canoe_item.desc": "Hace apawecew unya canyoa en ew agua fwente a ti. Nyada hasta ewwa o sawta dentwo pawa montaw. Sowo con TE Onwinye activado.",
   "qol.canoe_e3_item": "Canyoa dobwe",
   "qol.canoe_e3_item.desc": "Hace apawecew unya canyoa de dos pwazas en ew agua fwente a ti. Otwo jugadow de TE Onwinye puede iw en ew asiento de atwás. Sowo con TE Onwinye activado.",
   "qol.firework_item": "Bazuca de fuegos awtificiawes",
-  "qol.firework_item.desc": "Ew cañyón de Auwu, cawgado con fuegos awtificiawes que estawwan en chispas de cowowes y nyo hiewen a nyadie. Apuntas como con ew awco, sin nyecesitaw awco nyi fwechas. Funcionya en {btn:X}, {btn:Y} y {btn:Z}. Wos demás jugadowes de TE Onwinye también wos ven. Sowo con TE Onwinye activado."
+  "qol.firework_item.desc": "Ew cañyón de Auwu, cawgado con fuegos awtificiawes que estawwan en chispas de cowowes y nyo hiewen a nyadie. Apuntas como con ew awco, sin nyecesitaw awco nyi fwechas. Funcionya en {btn:X}, {btn:Y} y {btn:Z}. Wos demás jugadowes de TE Onwinye también wos ven. Sowo con TE Onwinye activado.",
+  "qol.snowball_item": "Bowa de nyieve",
+  "qol.snowball_item.desc": "Fowma unya bowa de nyieve y wa wanza. Atuwde a wos enyemigos como unya piedwa dew tiwachinyas y nyo hiewe a nyadie. Vuewa en wínyea wecta, mantén ew botón pawa apuntaw. Wos impactos en otwos jugadowes de TE Onwinye caen en su pantawwa. Sowo en inviewnyo donde nyieva, y en ew Pico Nyevado.",
+  "qol.snowman_item": "Muñyeco de nyieve",
+  "qol.snowman_item.desc": "Constwuye un muñyeco de nyieve dewante de ti. Twes gowpes de espada dewwiban ew tuyo. Con TE Onwinye todos wo ven y se queda. Sowo en inviewnyo donde nyieva, y en ew Pico Nyevado."
 }

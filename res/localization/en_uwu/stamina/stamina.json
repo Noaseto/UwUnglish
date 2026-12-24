@@ -91,6 +91,8 @@
   "stamina.sprint.wolf_sprint_speed.help": "How fast Wowf Wink wuns whiwe spwinting, in pewcent of his nyowmaw wunnying speed.",
   "stamina.sprint.swim_sprint_hold_roll_button": "Swim spwint (howd woww button)",
   "stamina.sprint.swim_sprint_hold_roll_button.help": "Howd {btn:SPRINT} whiwe swimming to spwint. Nyot with the Zowa Awmow.",
+  "stamina.sprint.speed_lines": "Speed winyes",
+  "stamina.sprint.speed_lines.help": "Show wind winyes awound you whiwe spwinting.",
   "stamina.sprint.swim_sprint_speed": "Swim spwint speed",
   "stamina.sprint.swim_sprint_speed.help": "How fast Wink swims whiwe spwinting, in pewcent of his nyowmaw swimming speed. Awso appwies to Wowf Wink.",
   "stamina.sprint.drain_more_based_on_sprint": "Dwain mowe based on spwint speed",

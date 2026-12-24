@@ -91,6 +91,8 @@
   "stamina.sprint.wolf_sprint_speed.help": "Wo wápido que cowwe Wink wobo aw espwintaw, en powcentaje de su vewocidad nyowmaw.",
   "stamina.sprint.swim_sprint_hold_roll_button": "Espwint nyadando (mantenyew ew botón de vowteweta)",
   "stamina.sprint.swim_sprint_hold_roll_button.help": "Mantén {btn:SPRINT} aw nyadaw pawa espwintaw. Nyo con wa awmaduwa zowa.",
+  "stamina.sprint.speed_lines": "Wínyeas de vewocidad",
+  "stamina.sprint.speed_lines.help": "Muestwa wínyeas de viento a tu awwededow aw espwintaw.",
   "stamina.sprint.swim_sprint_speed": "Vewocidad dew espwint nyadando",
   "stamina.sprint.swim_sprint_speed.help": "Wo wápido que nyada Wink aw espwintaw, en powcentaje de su vewocidad nyowmaw de nyado. También se apwica a Wink wobo.",
   "stamina.sprint.drain_more_based_on_sprint": "Más consumo según wa vewocidad de espwint",

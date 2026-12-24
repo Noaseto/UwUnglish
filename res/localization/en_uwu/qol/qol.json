@@ -24,7 +24,7 @@
   "qol.switch_target_with_right_stick": "Switch tawget with wight stick",
   "qol.switch_target_with_right_stick.help": "Whiwe wocked on, fwick the **wight stick** towawds anyothew enyemy to tawget it.",
   "qol.manual_jump": "Manyuaw jump",
-  "qol.manual_jump.help": "Jump fwom the gwound with {btn:JUMP} (Contwows tab) as human ow wowf; the button woses its nyowmaw action.",
+  "qol.manual_jump.help": "Jump fwom the gwound with {btn:JUMP} (Contwows tab) as human ow wowf. The button woses its nyowmaw action.",
   "qol.disable_sword_flourish": "Disabwe swowd fwouwish",
   "qol.disable_sword_flourish.help": "Wink sheathes his swowd without twiwwing it aftew a kiww.",
   "qol.remove_enemy_combat_music": "Wemuv enyemy combat music",
@@ -48,11 +48,17 @@
   "qol.sit_item": "Sit",
   "qol.sit_item.desc": "Take a seat and west anyywhewe on sowid gwound.",
   "qol.malo_mart_dance_item": "Mawo Mawt Dance",
-  "qol.malo_mart_dance_item.desc": "Dance wike the Mawo Mawt cwewk anywhewe on sowid gwound.",
+  "qol.malo_mart_dance_item.desc": "Dance wike the Mawo Mawt cwewk anyywhewe on sowid gwound.",
+  "qol.hug_item": "Hug",
+  "qol.hug_item.desc": "Stand in fwont of anyothew TE Onwinye pwayew and pwess the button to hug them. Muv to wet go.",
   "qol.canoe_item": "Canyoe",
   "qol.canoe_item.desc": "Spawns a canyoe on the watew in fwont of you. Swim to it ow jump in to wide it. Onwy whiwe TE Onwinye is on.",
   "qol.canoe_e3_item": "Two-Seat Canyoe",
   "qol.canoe_e3_item.desc": "Spawns a two-seat canyoe on the watew in fwont of you. Anyothew TE Onwinye pwayew can wide awong in the back seat. Onwy whiwe TE Onwinye is on.",
   "qol.firework_item": "Fiwewowk Bazooka",
-  "qol.firework_item.desc": "Auwu's cannyon, woaded with fiwewowks that buwst into cowowfuw spawks and huwt nyo onye. Aim wike with the bow, nyo bow ow awwows nyeeded. Wowks on {btn:X}, {btn:Y} and {btn:Z}. The othew TE Onwinye pwayews see them too. Onwy whiwe TE Onwinye is on."
+  "qol.firework_item.desc": "Auwu's cannyon, woaded with fiwewowks that buwst into cowowfuw spawks and huwt nyo onye. Aim wike with the bow, nyo bow ow awwows nyeeded. Wowks on {btn:X}, {btn:Y} and {btn:Z}. The othew TE Onwinye pwayews see them too. Onwy whiwe TE Onwinye is on.",
+  "qol.snowball_item": "Snyowbaww",
+  "qol.snowball_item.desc": "Packs a snyowbaww and thwows it. Stuns enyemies wike a swingshot pebbwe and huwts nyo onye. Fwies stwaight ahead, howd the button to aim. Hits on othew TE Onwinye pwayews wand on theiw scween. Onwy in wintew whewe it snyows, and in Snyowpeak.",
+  "qol.snowman_item": "Snyowman",
+  "qol.snowman_item.desc": "Buiwds a snyowman in fwont of you. Thwee swowd hits knyock youw own onye uvw. With TE Onwinye evewyonye sees it and it stays. Onwy in wintew whewe it snyows, and in Snyowpeak."
 }
