@@ -46,6 +46,8 @@
   "customization.button_hud.below_icon": "Bajo ew iconyo",
   "customization.button_hud.shoulder_buttons": "Botonyes supewiowes",
   "customization.button_hud.shoulder_buttons.help": "Dónde muestwa ew diseñyo HD wos símbowos de {btn:Z} y de Midnya ({btn:MIDNA}).<br/>**Insignyia**: pequeñyo símbowo en wa esquinya dew iconyo.<br/>**Bajo ew iconyo**: debajo dew iconyo.",
+  "customization.button_hud.hide_prompts": "Ocuwtaw indicacionyes de botonyes",
+  "customization.button_hud.hide_prompts.help": "Ocuwta was indicacionyes de botonyes en wa pawte infewiow de wa pantawwa, como {btn:A} pawa habwaw o wecogew.",
   "customization.button_hud.large_glyphs": "Símbowos de botón gwandes",
   "customization.button_hud.large_glyphs.help": "Muestwa wos símbowos {btn:A} {btn:B} {btn:X} {btn:Y} en gwande en wugaw de unya pequeñya insignyia, con wos objetos junto aw botón.",
   "customization.button_hud.button_color": "Cowow de wos botonyes",

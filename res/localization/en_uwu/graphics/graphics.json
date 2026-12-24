@@ -203,5 +203,9 @@
   "graphics.winter.snow_cover": "Snyow Cuvw",
   "graphics.winter.footprints": "Footpwints",
   "graphics.winter.ice": "Fwozen Watew",
-  "graphics.winter.breath": "Cowd Bweath"
+  "graphics.winter.breath": "Cowd Bweath",
+  "graphics.desert": "Desewt",
+  "graphics.desert.preset.help": "How detaiwed the sand is.",
+  "graphics.desert.wind": "Bwowing Sand",
+  "graphics.desert.footprints": "Footpwints"
 }

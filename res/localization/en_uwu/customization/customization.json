@@ -46,6 +46,8 @@
   "customization.button_hud.below_icon": "Bewow Icon",
   "customization.button_hud.shoulder_buttons": "Shouwdew Buttons",
   "customization.button_hud.shoulder_buttons.help": "Whewe the HD wayout shows the {btn:Z} and Midnya ({btn:MIDNA}) symbows.<br/>**Badge**: smaww symbow in the icon's cownyew.<br/>**Bewow Icon**: undew the icon.",
+  "customization.button_hud.hide_prompts": "Hide Button Pwompts",
+  "customization.button_hud.hide_prompts.help": "Hides the button pwompts at the bottom of the scween, wike {btn:A} to tawk ow pick up.",
   "customization.button_hud.large_glyphs": "Wawge Button Symbows",
   "customization.button_hud.large_glyphs.help": "Shows the {btn:A} {btn:B} {btn:X} {btn:Y} symbows wawge instead of a smaww badge, with items beside the button.",
   "customization.button_hud.button_color": "Button Cowow",

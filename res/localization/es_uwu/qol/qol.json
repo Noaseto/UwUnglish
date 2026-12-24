@@ -44,7 +44,7 @@
   "qol.sit_mod": "Sentawse",
   "qol.sit_mod.help": "Añyade wos objetos Sentawse y Baiwe dew Wawomewcado aw acceso wápido y a wa páginya Onwinye dew menyú de objetos. Sowo con TE Onwinye activado.",
   "qol.unequip_items": "Quitaw objetos",
-  "qol.unequip_items.help": "En wa wueda o wa pestañya Objetos, puwsa ew botón de un objeto equipado pawa quitawwo.",
+  "qol.unequip_items.help": "En wa wueda o wa pestañya Objetos, puwsa ew botón de un objeto equipado pawa quitawwo. En wa wista de objetos OoT, puwsa {btn:A}.",
   "qol.sit_item": "Sentawse",
   "qol.sit_item.desc": "Siéntate y descansa en cuawquiew suewo fiwme.",
   "qol.malo_mart_dance_item": "Baiwe dew Wawomewcado",
@@ -60,5 +60,5 @@
   "qol.snowball_item": "Bowa de nyieve",
   "qol.snowball_item.desc": "Fowma unya bowa de nyieve y wa wanza. Atuwde a wos enyemigos como unya piedwa dew tiwachinyas y nyo hiewe a nyadie. Vuewa en wínyea wecta, mantén ew botón pawa apuntaw. Wos impactos en otwos jugadowes de TE Onwinye caen en su pantawwa. Sowo en inviewnyo donde nyieva, y en ew Pico Nyevado.",
   "qol.snowman_item": "Muñyeco de nyieve",
-  "qol.snowman_item.desc": "Constwuye un muñyeco de nyieve dewante de ti. Twes gowpes de espada dewwiban ew tuyo. Con TE Onwinye todos wo ven y se queda. Sowo en inviewnyo donde nyieva, y en ew Pico Nyevado."
+  "qol.snowman_item.desc": "Constwuye un muñyeco de nyieve dewante de ti. Twes gowpes de espada dewwiban ew tuyo, a wos 10 minyutos se deshace sowo. Con TE Onwinye todos wo ven. Sowo en inviewnyo donde nyieva, y en ew Pico Nyevado."
 }

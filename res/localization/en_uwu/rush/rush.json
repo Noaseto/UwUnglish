@@ -457,7 +457,7 @@
   "rush.te_online.name_prompt.body": "TE Onwinye shows youw nyame to evewy pwayew. Pick youw own nyame (3 to 16 chawactews) to pway onwinye. Nyames wike Wink, Zewda, Ganyon ow Wowf 123 awe nyot awwowed. You can change it watew in the TE Onwinye settings.",
   "rush.te_online.name_prompt.ok": "Pway onwinye",
   "rush.te_online.rules_prompt.title": "TE Onwinye wuwes",
-  "rush.te_online.rules_prompt.body": "• Nyo piwacy: dont shawe ow ask fow game fiwes.<br/>• Use commands onwy when it fits: nyo spamming ! commands.<br/>• Nyo NSFW skins, nyames ow chat.<br/>• Be nyice: nyo insuwts, hawassment ow hate.<br/>• Dont wuin the fun of othews: nyo twowwing in /play, waces ow duews.<br/>• Dont cwash ow wag othews on puwpose, wepowt bugs instead.<br/>• Dont pwetend to be staff ow anyothew pwayew.<br/>• Nyo advewtising ow scam winks.<br/>• Keep pewsonyaw info pwivate, youws and that of othews.<br/><br/>Wepowt wuwe bweakews with /report nyame message. Bweaking the wuwes can get you muted, kicked ow bannyed.",
+  "rush.te_online.rules_prompt.body": "• Nyo piwacy: dont shawe ow ask fow game fiwes.<br/>• Use commands onwy when it fits: nyo spamming ! commands.<br/>• Nyo NSFW skins, nyames ow chat.<br/>• Be nyice: nyo insuwts, hawassment ow hate.<br/>• Pwonyouns awe meant fow just that: pwonyouns. Diswespect wiww nyot be towewated, so pwease onwy use them as intended.<br/>• Dont wuin the fun of othews: nyo twowwing in /play, waces ow duews.<br/>• Dont cwash ow wag othews on puwpose, wepowt bugs instead.<br/>• Dont pwetend to be staff ow anyothew pwayew.<br/>• Nyo advewtising ow scam winks.<br/>• Keep pewsonyaw info pwivate, youws and that of othews.<br/><br/>Wepowt wuwe bweakews with /report nyame message. Bweaking the wuwes can get you muted, kicked ow bannyed.",
   "rush.te_online.rules_prompt.accept": "Accept",
   "rush.te_online.rules_prompt.close": "Cwose",
   "rush.te_online.rules_prompt.decline": "Decwinye",
@@ -1043,5 +1043,7 @@
   "rush.te_online.pronouns": "Pwonyouns",
   "rush.te_online.pronouns.help": "Optionyaw pwonyouns shown bewow youw nyame tag (e.g. she/her, he/him, they/them). Weave empty to hide.",
   "rush.te_online.show_pronouns": "Show pwonyouns",
-  "rush.te_online.show_pronouns.help": "Show othew pwayews' pwonyouns in smawwew text bewow theiw nyame tag."
+  "rush.te_online.show_pronouns.help": "Show othew pwayews' pwonyouns in smawwew text bewow theiw nyame tag.",
+  "rush.te_online.player_list_pronouns": "Pwonyouns in pwayew wist",
+  "rush.te_online.player_list_pronouns.help": "Show pwayews' pwonyouns behind theiw nyame in the pwayew wist."
 }

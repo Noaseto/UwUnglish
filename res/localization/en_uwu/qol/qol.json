@@ -44,7 +44,7 @@
   "qol.sit_mod": "Sit",
   "qol.sit_mod.help": "Adds Sit and Mawo Mawt Dance items to Quick Access and the Onwinye item wheew page. Onwy whiwe TE Onwinye is on.",
   "qol.unequip_items": "Unyequip items",
-  "qol.unequip_items.help": "In the item wheew ow Items tab, pwess the button an item is on to take it off.",
+  "qol.unequip_items.help": "In the item wheew ow Items tab, pwess the button an item is on to take it off. In the OoT item wist, pwess {btn:A}.",
   "qol.sit_item": "Sit",
   "qol.sit_item.desc": "Take a seat and west anyywhewe on sowid gwound.",
   "qol.malo_mart_dance_item": "Mawo Mawt Dance",
@@ -60,5 +60,5 @@
   "qol.snowball_item": "Snyowbaww",
   "qol.snowball_item.desc": "Packs a snyowbaww and thwows it. Stuns enyemies wike a swingshot pebbwe and huwts nyo onye. Fwies stwaight ahead, howd the button to aim. Hits on othew TE Onwinye pwayews wand on theiw scween. Onwy in wintew whewe it snyows, and in Snyowpeak.",
   "qol.snowman_item": "Snyowman",
-  "qol.snowman_item.desc": "Buiwds a snyowman in fwont of you. Thwee swowd hits knyock youw own onye uvw. With TE Onwinye evewyonye sees it and it stays. Onwy in wintew whewe it snyows, and in Snyowpeak."
+  "qol.snowman_item.desc": "Buiwds a snyowman in fwont of you. Thwee swowd hits knyock youw own onye uvw, aftew 10 minyutes it fawws apawt by itsewf. With TE Onwinye evewyonye sees it. Onwy in wintew whewe it snyows, and in Snyowpeak."
 }

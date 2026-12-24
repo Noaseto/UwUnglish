@@ -203,5 +203,9 @@
   "graphics.winter.snow_cover": "Capa de nyieve",
   "graphics.winter.footprints": "Huewwas",
   "graphics.winter.ice": "Agua hewada",
-  "graphics.winter.breath": "Awiento fwío"
+  "graphics.winter.breath": "Awiento fwío",
+  "graphics.desert": "Desiewto",
+  "graphics.desert.preset.help": "Ew nyivew de detawwe de wa awenya.",
+  "graphics.desert.wind": "Awenya en ew viento",
+  "graphics.desert.footprints": "Huewwas"
 }

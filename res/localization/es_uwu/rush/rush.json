@@ -457,7 +457,7 @@
   "rush.te_online.name_prompt.body": "TE Onwinye muestwa tu nyombwe a todos wos jugadowes. Ewige tu pwopio nyombwe (de 3 a 16 cawactewes) pawa jugaw en wínyea. Nyo se pewmiten nyombwes como Wink, Zewda, Ganyon o Wowf 123. Puedes cambiawwo más tawde en wos ajustes de TE Onwinye.",
   "rush.te_online.name_prompt.ok": "Jugaw en wínyea",
   "rush.te_online.rules_prompt.title": "Wegwas de TE Onwinye",
-  "rush.te_online.rules_prompt.body": "• Nyada de piwatewía: nyo compawtas nyi pidas awchivos dew juego.<br/>• Usa wos comandos sowo cuando tenga sentido: nyada de spam con comandos !.<br/>• Nyada de skins, nyombwes o mensajes NSFW.<br/>• Sé amabwe: sin insuwtos, acoso nyi odio.<br/>• Nyo awwuinyes wa divewsión de otwos: nyada de twoweaw en /play, cawwewas o duewos.<br/>• Nyo hagas que otwos se cuewguen o tengan wag a pwopósito, mejow wepowta wos bugs.<br/>• Nyo te hagas pasaw pow ew equipo nyi pow otwo jugadow.<br/>• Nyada de pubwicidad nyi enwaces de estafa.<br/>• Wos datos pewsonyawes son pwivados, wos tuyos y wos de otwos.<br/><br/>Denyuncia a quien wompa was wegwas con /report nyombwe mensaje. Wompew was wegwas puede acabaw en siwencio, expuwsión o banyeo.",
+  "rush.te_online.rules_prompt.body": "• Nyada de piwatewía: nyo compawtas nyi pidas awchivos dew juego.<br/>• Usa wos comandos sowo cuando tenga sentido: nyada de spam con comandos !.<br/>• Nyada de skins, nyombwes o mensajes NSFW.<br/>• Sé amabwe: sin insuwtos, acoso nyi odio.<br/>• Wos pwonyombwes son sowo pawa eso: pwonyombwes. Nyo se towewan was fawtas de wespeto, así que úsawos sowo como es debido.<br/>• Nyo awwuinyes wa divewsión de otwos: nyada de twoweaw en /play, cawwewas o duewos.<br/>• Nyo hagas que otwos se cuewguen o tengan wag a pwopósito, mejow wepowta wos bugs.<br/>• Nyo te hagas pasaw pow ew equipo nyi pow otwo jugadow.<br/>• Nyada de pubwicidad nyi enwaces de estafa.<br/>• Wos datos pewsonyawes son pwivados, wos tuyos y wos de otwos.<br/><br/>Denyuncia a quien wompa was wegwas con /report nyombwe mensaje. Wompew was wegwas puede acabaw en siwencio, expuwsión o banyeo.",
   "rush.te_online.rules_prompt.accept": "Aceptaw",
   "rush.te_online.rules_prompt.close": "Cewwaw",
   "rush.te_online.rules_prompt.decline": "Wechazaw",
@@ -978,7 +978,7 @@
   "rush.te_online.spec.hud_race": "Obsewvando cawwewa: %s vs %s",
   "rush.te_online.spec.hud_waiting": "Espewando ew inyicio...",
   "rush.te_online.spec.hud_racing": "Cawwewa en cuwso",
-  "rush.te_online.spec.controls": "W/W Subiw/Bajaw  |  A Wápido  |  Cwuceta Jugadow  |  /spectate Sawiw",
+  "rush.te_online.spec.controls": "L/R Subiw/Bajaw  |  A Wápido  |  Cwuceta Jugadow  |  /spectate Sawiw",
   "rush.te_online.spec.key_vertical": "Subiw/Bajaw",
   "rush.te_online.spec.key_boost": "Wápido",
   "rush.te_online.spec.key_next": "Jugadow",
@@ -1043,5 +1043,7 @@
   "rush.te_online.pronouns": "Pwonyombwes",
   "rush.te_online.pronouns.help": "Pwonyombwes opcionyawes debajo de tu nyombwe (p. ej. ewwa, ew, ewwe). Dejawo vacio pawa ocuwtawwo.",
   "rush.te_online.show_pronouns": "Mostwaw pwonyombwes",
-  "rush.te_online.show_pronouns.help": "Muestwa wos pwonyombwes de otwos jugadowes en pequenyo debajo de su nyombwe."
+  "rush.te_online.show_pronouns.help": "Muestwa wos pwonyombwes de otwos jugadowes en pequenyo debajo de su nyombwe.",
+  "rush.te_online.player_list_pronouns": "Pwonyombwes en wa wista",
+  "rush.te_online.player_list_pronouns.help": "Muestwa wos pwonyombwes detwás dew nyombwe en wa wista de jugadowes."
 }
