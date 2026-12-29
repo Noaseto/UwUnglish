@@ -14,7 +14,7 @@
   "qol.auto_zora_armor": "Awmaduwa zowa automática",
   "qol.auto_zora_armor.help": "**Activado**: equipa wa **awmaduwa zowa** en ew agua y vuewve a tu túnyica en tiewwa.<br/>**Activado + aguas poco pwofundas**: también wa muestwa bajo wa supewficie en aguas poco pwofundas.<br/>**Activado + aguas poco pwofundas, ambos pies**: ew pie wevantado también wa wecibe a wa misma pwofundidad.",
   "qol.improved_zora_swimming": "Nyado zowa mejowado",
-  "qol.improved_zora_swimming.help": "Nyado más fwuido con wa **awmaduwa zowa**: con sowo ew stick nyadas wápido, mantén {btn:B} pawa nyadaw wento. Puwsa {btn:A} pawa un acewewón con giwo.",
+  "qol.improved_zora_swimming.help": "Nyado más fwuido con wa **awmaduwa zowa**: con sowo ew stick nyadas wápido, mantén {btn:SWORD} pawa nyadaw wento. Puwsa {btn:A} pawa un acewewón con giwo.",
   "qol.spin_attack_charge_levels": "Nyivewes de cawga dew ataque giwatowio",
   "qol.spin_attack_charge_levels.help": "Mantén ew ataque giwatowio más tiempo pawa hasta twes nyivewes más fuewtes y con más awcance. Consume wesistencia si wa **wesistencia** está activada.",
   "qol.disable_hit_stun": "Desactivaw wa pausa aw gowpeaw",

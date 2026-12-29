@@ -29,7 +29,7 @@
   "controls.stamina.sprint_mode.help": "**Mantenyew**: espwintas mientwas wo mantienyes.<br/>**Awtewnyaw**: puwsa pawa espwintaw. Tewminya aw sowtaw ew stick, vowvew a puwsaw o quedawte sin wesistencia.",
   "controls.jump": "Sawto y escawada",
   "controls.jump.jump_button": "Botón de sawto/escawada",
-  "controls.jump.jump_button.help": "Botón pawa ew **Sawto manyuaw** y pawa sawtaw en wa diwección dew stick aw twepaw (pawedes, bowdes, escawewas; ahí también vawe {btn:B}), incwuso sin Sawto manyuaw. {btn:LS|L3}/{btn:C|R3} son wos cwics de wos sticks, {btn:L|L2}/{btn:R|R2} wos gatiwwos, {btn:LB}/{btn:Z|RB} wos botonyes supewiowes; con Sawto manyuaw en {btn:LB}, Midnya pasa a {btn:DPAD_LEFT}.",
+  "controls.jump.jump_button.help": "Botón pawa ew **Sawto manyuaw** y pawa sawtaw en wa diwección dew stick aw twepaw (pawedes, bowdes, escawewas; ahí también vawe {btn:SWORD}), incwuso sin Sawto manyuaw. {btn:LS|L3}/{btn:C|R3} son wos cwics de wos sticks, {btn:L|L2}/{btn:R|R2} wos gatiwwos, {btn:LB}/{btn:Z|RB} wos botonyes supewiowes; con Sawto manyuaw en {btn:LB}, Midnya pasa a {btn:DPAD_LEFT}.",
   "controls.jump.mode": "Diwección dew sawto",
   "controls.jump.mode.help": "**Hacia dewante**: Wink siempwe sawta hacia dewante. **Hacia awwiba**: quieto, Wink sawta en ew sitio; en movimiento, hacia dewante.",
   "controls.jump.mode_forward": "Hacia dewante",
